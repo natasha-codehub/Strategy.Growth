@@ -21,7 +21,18 @@ window.CASES.push({
     question: "What do you do?",
     options: [
       { id: "match", label: "Match Jio's prices", after: "You keep more customers, but your profit falls. This only works if you can pay for it for years." },
-      { id: "hold", label: "Hold your price and sell better service", after: "Some customers will stay for quality. My view: against free, service alone rarely holds the mass market." },
+      { id: "hold", label: "Hold your price and sell better service", after: "Some customers will stay for quality. My view: against free, service alone rarely holds the mass market.",
+        money: {
+          title: "The money check (made-up numbers)",
+          lines: [
+            "100 customers pay ₹200 each. That is ₹20,000.",
+            "Cut to ₹100 and keep all of them: ₹10,000.",
+            "Hold at ₹200 and lose 30: ₹14,000."
+          ],
+          point: "Holding wins on revenue as long as you keep more than half, and they still pay ₹200.",
+          watch: "Watch the second SIM. A customer can stay with you and still move their spending to Jio.",
+          ask: "So who stays, and who are you ready to lose?"
+        } },
       { id: "merge", label: "Merge with another operator", after: "You gain size and cut costs. You give up control, and customers can leave while you are busy merging." }
     ],
     giveUp: "What do you give up with this choice?"

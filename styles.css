@@ -41,6 +41,7 @@ textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:2px sol
 :focus-visible{outline:3px solid var(--margin);outline-offset:2px}
 main:focus{outline:none}
 .note{background:#fff;border-left:5px solid var(--ink);padding:12px 18px;margin:24px 0;animation:in .35s ease-out}
+.note h3{margin-top:0}
 @keyframes in{from{opacity:0;transform:translateY(6px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 @media (max-width:600px){header,main{padding-left:44px}body::before{left:24px}}

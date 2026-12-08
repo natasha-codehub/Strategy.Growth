@@ -13,6 +13,24 @@ Learn strategy one case at a time. You decide first, then see what happened.
 7. Quiz
 8. Your takeaway and one thing to try at work
 
+## Lenses for every case
+
+After the decision, look at each case through these:
+
+- **Good Strategy Bad Strategy:** What is the problem? What is your rule? Which actions follow?
+- **Playing to Win:** What must be true for the choice to work?
+- **Porter:** Are you cheapest, different or niche? Are you stuck in the middle?
+- **Blue Ocean:** What will you drop, reduce, raise and create?
+
+Add others when they fit, such as five forces, Jobs To Be Done or 7 Powers. Add a money check with simple numbers where money drives the choice.
+
+### Jio, 2016: if you hold your price
+
+- **Good Strategy Bad Strategy:** The problem is free calls, an unproven new network and a short window. Then pick your rule and the actions that follow.
+- **Playing to Win:** High payers must value reliability over price. You must really be better. Jio must stay patchy long enough.
+- **Porter:** You chose to be different. Cutting prices halfway too would leave you stuck in the middle.
+- **Blue Ocean:** Better service only raises one thing. It is still the same fight. What could you drop, reduce or create?
+
 ## Run it
 
 Plain HTML, CSS and JavaScript. No build step. Open `index.html` in a browser.

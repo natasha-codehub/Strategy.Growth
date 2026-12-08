@@ -111,6 +111,13 @@
     } else if (step === 2) {
       var mine = c.decision.options.filter(function (o) { return o.id === a.choice; })[0];
       if (mine) add(el("div", { class: "note" }, [el("p", {}, "You chose: " + mine.label + "."), el("p", {}, mine.after)]));
+      if (mine && mine.money) add(el("div", { class: "note" }, [
+        el("h3", {}, mine.money.title),
+        items("ul", mine.money.lines),
+        el("p", {}, el("span", { class: "mark" }, mine.money.point)),
+        el("p", {}, mine.money.watch),
+        el("p", {}, mine.money.ask)
+      ]));
       add(paras(c.happened));
     } else if (step === 3) {
       add(frameworkBlock(c.framework));
