@@ -216,6 +216,62 @@
     ].join("\n");
   }
 
+  function quizzes() {
+    var rows = window.QUIZZES.map(function (set) {
+      var best = answers("quiz-" + set.id).best;
+      return el("a", { class: "case-row", href: "#/quiz/" + set.id }, [
+        el("h2", {}, set.title),
+        el("p", {}, set.about),
+        el("p", { class: "meta" }, set.questions.length + " questions." + (best != null ? " Best score: " + best + " of " + set.questions.length + "." : ""))
+      ]);
+    });
+    show([el("h1", {}, "Quizzes")].concat(rows));
+  }
+
+  function quiz(set) {
+    var i = 0, score = 0, missed = [];
+    function ask() {
+      var q = set.questions[i];
+      var feedback = el("div", { "aria-live": "polite" });
+      var next = el("button", { class: "btn", type: "button" }, i === set.questions.length - 1 ? "See my score" : "Next question");
+      next.disabled = true;
+      next.addEventListener("click", function () { i += 1; if (i < set.questions.length) ask(); else result(); window.scrollTo(0, 0); app.focus({ preventScroll: true }); });
+      var buttons = q.options.map(function (label, j) {
+        var b = el("button", { class: "choice", type: "button" }, label);
+        b.addEventListener("click", function () {
+          var right = j === q.answer;
+          if (right) score += 1; else missed.push(q);
+          buttons.forEach(function (x, k) {
+            x.disabled = true;
+            if (k === q.answer) { x.classList.add("correct"); x.textContent = q.options[k] + " (right answer)"; }
+            else if (k === j) { x.classList.add("wrong"); x.textContent = q.options[k] + " (your pick)"; }
+          });
+          feedback.replaceChildren(el("div", { class: "note" }, [el("p", {}, [el("strong", {}, right ? "Spot on. " : "Not quite. "), q.why])]));
+          next.disabled = false;
+        });
+        return b;
+      });
+      show([
+        el("div", { class: "progress", "aria-hidden": "true" }, set.questions.map(function (_, k) { return el("i", { class: k <= i ? "on" : "" }); })),
+        el("p", { class: "meta" }, set.title + ", question " + (i + 1) + " of " + set.questions.length),
+        el("h2", {}, q.q)
+      ].concat(buttons, [feedback, next]));
+    }
+    function result() {
+      var a = answers("quiz-" + set.id);
+      a.best = Math.max(score, a.best || 0);
+      save("quiz-" + set.id, a);
+      var review = missed.length ? [el("h3", {}, "Go over these")].concat(missed.map(function (q) {
+        return el("div", { class: "note" }, [el("p", {}, q.q), el("p", {}, [el("strong", {}, q.options[q.answer] + ". "), q.why])]);
+      })) : [];
+      show([el("h1", {}, score + " of " + set.questions.length), el("p", {}, set.title)].concat(review, [
+        el("button", { class: "btn", type: "button", on: { click: function () { i = 0; score = 0; missed = []; ask(); } } }, "Try again"),
+        el("button", { class: "btn ghost", type: "button", on: { click: function () { location.hash = "#/quizzes"; } } }, "All quizzes")
+      ]));
+    }
+    ask();
+  }
+
   function route() {
     var parts = location.hash.replace(/^#\//, "").split("/");
     if (parts[0] === "case") {
@@ -227,7 +283,11 @@
         if (step > 1 && !(a.choice && a.giveUp)) step = 1;
         player(c, step);
       } else library();
-    } else if (parts[0] === "frameworks") frameworks();
+    } else if (parts[0] === "quiz") {
+      var set = window.QUIZZES.filter(function (x) { return x.id === parts[1]; })[0];
+      if (set) quiz(set); else quizzes();
+    } else if (parts[0] === "quizzes") quizzes();
+    else if (parts[0] === "frameworks") frameworks();
     else library();
     window.scrollTo(0, 0);
     app.focus({ preventScroll: true });

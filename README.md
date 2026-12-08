@@ -31,6 +31,26 @@ Add others when they fit, such as five forces, Jobs To Be Done or 7 Powers. Add 
 - **Porter:** You chose to be different. Cutting prices halfway too would leave you stuck in the middle.
 - **Blue Ocean:** Better service only raises one thing. It is still the same fight. What could you drop, reduce or create?
 
+## Quizzes
+
+Four sets, in `quizzes.js`:
+
+| Set | What it builds | Topics to keep adding |
+|---|---|---|
+| Business strategy | How you choose to win | Porter, five forces, blue ocean, moats |
+| Financial strategy | Where the money goes | P&L, EBITDA, margin, payback, pricing |
+| Product strategy | What to build and when | Four tests, sequencing, roadmap, OKRs, PR/FAQ |
+| Go-to-market strategy | Who you reach first | Beachhead, buyer and user, positioning, channels |
+
+How to write a question:
+
+- Start with a short story or a few numbers.
+- Give one right answer and believable wrong ones.
+- Say why in one or two plain lines.
+- Check every sum twice.
+
+After each new case, add one or two questions to the matching set.
+
 ## Run it
 
 Plain HTML, CSS and JavaScript. No build step. Open `index.html` in a browser.
