@@ -201,9 +201,11 @@
       if (c.framework.inThisCase) add(el("div", { class: "note" }, [el("p", {}, c.framework.inThisCase)]));
       if (c.lenses) add(el("div", { class: "note" }, [el("h3", {}, "Look at it through these lenses"), el("p", {}, c.lenses)]));
     } else if (step === 4) {
+      add(el("p", {}, "You have seen what happened. Now judge the move, the way a Director does in a review."));
+      if (c.grade.move) add(el("div", { class: "note" }, [el("h3", {}, "The move to grade"), el("p", {}, c.grade.move)]));
       add(el("p", {}, c.grade.question));
       var r1;
-      add(picker("grade", c.grade.options.map(function (g) { return { id: g, label: g }; }), function () { r1.refresh(); }));
+      add(picker("grade", c.grade.options.map(function (g) { return typeof g === "string" ? { id: g, label: g } : g; }), function () { r1.refresh(); }));
       add(text("gradeWhy", c.grade.why));
       r1 = reveal("Show my grade", "sawGrade", function () { return has("grade") && has("gradeWhy"); }, function () { return [el("p", {}, c.grade.oneView)]; });
       add(r1.nodes);
@@ -244,7 +246,9 @@
       if (c.sayItOut) add(el("div", { class: "note" }, [el("h3", {}, "Say it out loud"), el("p", {}, c.sayItOut)]));
       add(text("takeaway", "Your one takeaway, in your own words"));
       add(el("h3", {}, "Try it at work"));
-      add(el("p", {}, c.atWork));
+      var work = c.atWork.split(" Try this: ");
+      add(el("p", {}, work[0]));
+      if (work[1]) add(el("p", {}, [el("strong", {}, "Try this: "), document.createTextNode(work[1])]));
       add(text("atWork", "Your notes"));
       var status = el("p", { "aria-live": "polite" });
       add(el("button", { class: "btn ghost", type: "button", on: { click: function () {

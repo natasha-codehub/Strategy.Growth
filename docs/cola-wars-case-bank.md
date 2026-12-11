@@ -12,9 +12,13 @@ What happened, in plain words.
 
 The idea, with a name.
 
-Grade the move from A to D, then one way to fix it.
+Read the exact move the company made. Grade it from A to D with the scale below, say why, then compare with my grade. Then one way to fix it.
+
+**The grade scale (the same in every case).** A: great move, it worked and the edge should last. B: good move with a catch, it worked but it is easy to copy or has a cost. C: mixed, it helped for a while then caused trouble. D: weak move, it failed or did damage. Plus and minus sit between two letters. Ask two questions: did it work, and will the edge last?
 
 A line to say out loud, and one thing to try at work.
+
+**About "At work".** Written for a Senior AI PM at Avalara (US tax compliance) who builds strategic understanding of US taxation and of Avalara's direct and indirect competitors. Direct: Vertex, Sovos, Anrok, Numeral, TaxCloud, TaxJar, Stripe Tax and other sales tax automation companies. Indirect: tax tools inside ERP systems, payment and commerce platforms that add tax at checkout, accounting firms and big advisors, in-house spreadsheets and state portals, and general AI chatbots. Each line ends with a "Try this" task of about 10 minutes.
 
 A quiz of 3 or 4 questions. Answers sit right under each question, so cover them with your hand.
 
@@ -87,6 +91,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **The idea: a wedge.** The smaller player does not fight on the leader's ground. It finds one clear reason to try you that is costly for the leader to match.
 
+**The move to grade.** Pepsi sold a 12 oz bottle for the same nickel Coke charged for its 6.5 oz bottle.
+
 **My grade: B.** It saved Pepsi. But price is the easiest edge to copy. It got people in the door and gave them no reason to stay. Pepsi built that reason later (case 3).
 
 **Fix it.** Keep the nickel offer as the door. Add a second reason to stay, like a feeling about who you are.
@@ -95,7 +101,7 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **Say it out loud.** "When I am the smaller player, I do not copy the leader. I give people one clear reason to try me that is costly for the leader to match."
 
-**At work.** If your buyers already order by phone or EDI, "a little better" will not move them. A wedge they feel in one use will. Try this: name the one thing your portal does in 30 seconds that the phone cannot, such as reordering the last order in one click.
+**At work.** Smaller rivals such as Anrok and Numeral go after a small group of buyers, like software companies. They do not fight Avalara on everything. They give one clear reason to try them. Try this: read one rival's homepage. Write the one reason they give to try them. Then write what it would cost Avalara to match it.
 
 **Quiz**
 
@@ -122,6 +128,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **The idea: keep the secret, share the legwork.** Coke guarded the one thing nobody could copy (the formula and the brand) and let partners carry the heavy work (bottles, trucks, plants). Reach became its moat.
 
+**The move to grade.** Coke gave local owners the right to bottle and sell its drink, starting with a nominal one dollar, so other people paid for the plants.
+
 **My grade: A, with a catch.** It scaled the brand very fast with little of Coke's own money. The catch: the 1899 contract fixed the price and had no way to change it, even when ingredient costs moved. Coke fought its bottlers over it for decades, and the contract was reopened in 1921, 1978 and 1987.
 
 **Fix it.** Franchise the same way, but write a price formula that moves with costs from day one.
@@ -130,7 +138,7 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **Say it out loud.** "Coke kept the formula in a vault and gave away the trucks. I ask what we must hold tight and what partners can carry."
 
-**At work.** You run five systems: Portal, ERP, Salesforce, Atlas and EDI. Ask the same split. What must you own tightly, such as the pricing rules and the customer record? What can a partner system carry? And write the rules for how the numbers can change before you sign the contract, not after.
+**At work.** Avalara owns the tax rules, the rates and the filing record. Partners such as ERP, billing and ecommerce platforms carry the checkout and the invoice. What must Avalara own tightly? What can a partner carry? Try this: list your top three integrations. For each one, write who owns the customer and who owns the data.
 
 **Quiz**
 
@@ -161,6 +169,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **The idea: position against the leader.** If the leader owns the past, take the present. Notice the clever part: "young at heart" is a mindset, not an age. A mindset is a bigger market than a birth year.
 
+**The move to grade.** Pepsi aimed its brand at the young and the young at heart with the Pepsi Generation campaign.
+
 **My grade: A minus.** It gave Pepsi a clear place in people's heads. The cost: youth keeps moving. Each new generation must be won again. The student paper counts more than ten Pepsi logo changes, and the HBS case says the 2008 rebrand could cost over $1 billion.
 
 **Fix it.** Keep the "now" promise but anchor it in something that does not age, such as music or a feeling of fun, so each new look is a new coat on the same person.
@@ -169,7 +179,7 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **Say it out loud.** "If the leader owns the past, I take the present. And I describe my customer by how they think, not by their age."
 
-**At work.** In your women 30+ mental health PRD, ask whether "30+" is the real user or just a label. A mindset, such as being tired of being told to self-care, may describe the user better than an age band does.
+**At work.** Do not group tax buyers only by company size. A small seller and a big company can feel the same pain on the same day. Think in moments: a letter from a state, a launch in a new state, an audit notice. Try this: take one customer group your team uses and replace it with a moment. Write what that buyer needs in the first week.
 
 **Quiz**
 
@@ -196,6 +206,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **The idea: prove it, start small.** Do not argue that you are better. Let the customer find out, in a small market where a loss is cheap. Then scale what works.
 
+**The move to grade.** Pepsi ran blind taste tests in public, with no labels on the cups.
+
 **My grade: A.** The proof was simple, visible and hard to answer with ads. One caution, shown in case 5: a sip is not a full can.
 
 **Fix it.** Add a follow-up. Do people who switch in the test still buy Pepsi a month later? A sip test shows a first reaction, not a habit.
@@ -204,7 +216,7 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **Say it out loud.** "Pepsi did not say it was better. It let people find out in a small town, then scaled what worked."
 
-**At work.** This is an eval. Take two versions of an AI answer or a prompt, strip the labels, and ask three real users which one they trust. Do it before you argue about it in a meeting. Then ask a harder follow-up, such as which one they would use again tomorrow.
+**At work.** This is an eval. Take ten real US tax questions. Get an answer from Avalara, from a rival and from a general AI chatbot. Remove the names. Ask two tax pros which answer they would trust, and which one they would show an auditor. Try this: do it before you argue about it in a meeting.
 
 **Quiz**
 
@@ -235,6 +247,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **The idea: test the loss, not the liking.** Asking "do you like the new one?" is the wrong question. The right question is "what if the old one is gone?" Hartley names three research flaws: testers were not told that choosing one cola meant losing the other, only 30,000 to 40,000 of the nearly 200,000 testers tried the final formula, and no one measured how strongly people felt about Coke as a symbol.
 
+**The move to grade.** Coke replaced its old formula with a sweeter new one.
+
 **My grade: C.** The research was a D and the recovery was an A. The recovery worked because Coke listened, apologised and brought the original back fast. Hartley asks whether Coke planned it as a stunt. Nothing in these sources shows that it did.
 
 **Fix it.** Add, do not replace. Launch the new taste beside the old one. Tell testers that choosing the new one means losing the old one. Prepare a worst-case plan before you ship.
@@ -243,7 +257,7 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **Say it out loud.** "Coke asked if people liked the new taste. It should have asked what they would lose if the old one went away."
 
-**At work.** Before you turn off an old ordering path for long-time B2B customers, do not ask if they like the new portal. Ask what they would lose if the old way disappeared. Then run both for a while and watch who goes back.
+**At work.** Before you move customers from a familiar way to an AI agent, do not ask if they like it. Ask what they would lose. A tax manager signs the return and carries the risk. They may not hand it over on day one. Try this: run the agent and the old way side by side for one filing cycle. Watch who goes back.
 
 **Quiz**
 
@@ -274,6 +288,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **The idea: borrow trust.** A trusted name gives a new product a head start. The risk is that the new product can hurt the old one.
 
+**The move to grade.** Coke put its famous name on a second drink and launched Diet Coke in 1982.
+
 **My grade: A.** Look at the HBS table. The flagship Coke fell from 28.4 percent of U.S. volume in 1970 to 17.0 percent in 2009. Diet Coke grew from nothing to 9.9 percent. Coke Company's total share still rose from 34.7 to 41.9 percent. The new line caught what the old one lost.
 
 **Fix it.** Keep watching the core. Part of Diet Coke's growth came from customers who used to buy regular Coke.
@@ -282,7 +298,7 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **Say it out loud.** "Diet Coke borrowed the trust of the Coke name. The flagship shrank, but the company grew because the new line caught what the old one lost."
 
-**At work.** When you add a new feature under an existing product name, ask what trust it borrows and what it could damage. Track the old feature's usage after launch, not just the new one's.
+**At work.** The Avalara name stands for accurate tax. A new AI feature borrows that trust, and one wrong answer spends it. Try this: for your next AI feature, write what trust it borrows and the one failure that would hurt the old product. After launch, track the old product's usage too, not only the new one's.
 
 **Quiz**
 
@@ -314,6 +330,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **The trap in the question.** The bottler earns more dollars per case ($0.36 against $0.30). That looks better until you count the trucks, plants and people it needs to earn them. Dollars per case is not margin, and margin is not return on capital.
 
+**The move to grade.** Coke and Pepsi kept the syrup and brand business and left the plants and trucks to their bottlers.
+
 **My grade: A for the model.** The brand owner keeps four times the margin on far less machinery.
 
 **Fix it.** The risk is a squeezed partner. Coke had no legal duty to help its bottlers with marketing, yet it paid $540 million in marketing support to its top bottler in 2009. A brand owner who starves the bottler hurts itself.
@@ -322,7 +340,7 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **Say it out loud.** "The brand owner kept 32 cents of every dollar. The bottler kept 8. I ask where my product sits in that chain."
 
-**At work.** In your B2B eCommerce platform, who earns the margin and who carries the load? If your portal makes a distributor's staff work harder, they will go back to the phone. Try this: ask one distributor what a single order costs them to place today, in minutes.
+**At work.** Look at who earns the margin and who carries the load. Software and content are light. Filing work, chasing certificates and advice carry people and hours. Accounting firms and big advisors carry that load today. Try this: list what a tax team pays for. Mark each item light or heavy. Write which half Avalara wants to own.
 
 **Quiz**
 
@@ -353,6 +371,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **The idea: separate the brand from the heavy work.** Fix the weak part, then move it into its own company so the brand company stays lean and the numbers look clean.
 
+**The move to grade.** In 1986 Coke sold 51 percent of its bottling arm to the public and kept the rest, in a new company called Coca-Cola Enterprises.
+
 **My grade: A minus.** Look at Exhibit 3a. In 1995 Coke's long-term debt was 7.6 percent of assets. Pepsi's was 35.9 percent, because Pepsi still owned bottlers. The catch: Coke still depended on CCE to do the work. By 2009 CCE handled about 75 percent of Coke's North American bottle and can volume, and its margin was 7 percent.
 
 **Fix it.** Give the partner a fair way to earn. That was missing, and it caused case 10.
@@ -361,7 +381,7 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **Say it out loud.** "Coke fixed the weak bottlers, then put them in their own company. The brand stayed light and the heavy work sat somewhere else."
 
-**At work.** Look at your five systems. Which one is the heavy engine, and which one is the brain? If the engine is slow and you cannot change it, spin the work out behind a clean interface, like your Atlas middleware. Try this: draw the boundary where your team owns the rules and a partner owns the heavy lifting.
+**At work.** Filing in thousands of state and local places is the heavy engine. The tax rules and content are the brain. Could a partner, such as an accounting firm, carry some of the heavy work while Avalara owns the rules? Try this: draw a line down a page. On the left write what only Avalara should own. On the right write what a partner could carry.
 
 **Quiz**
 
@@ -390,6 +410,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **What happened next (checked December 2026).** The pendulum swung back. In September 2025 activist investor Elliott took a stake of about $4 billion in PepsiCo and pressed it to consider refranchising or spinning off its North American bottling. PepsiCo said it was evaluating "an integrated model" and agreed on December 8, 2025 to cut about 20 percent of its U.S. products and review its North American supply chain, with results due late 2026. Coke, for its part, sold a 40 percent stake in its Indian bottler's parent to the Jubilant Bhartia Group and filed draft IPO papers in November 2026. A trade report also mentions a plan to refranchise Coca-Cola Beverages Africa.
 
+**The move to grade.** In 2009 and 2010 Pepsi and Coke bought their biggest bottlers back.
+
 **My grade: B.** The 2010 buyback fit the market it faced. But the same two companies are now moving the other way. That tells you a structure is never final.
 
 **Fix it.** Do not treat structure as a belief. Review it each time your product mix, channel or margin shifts. Write down what would make you switch back.
@@ -398,7 +420,7 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **Say it out loud.** "Coke and Pepsi sold their bottlers, bought them back, and are now looking at selling them again. Structure is a bet that has an expiry date."
 
-**At work.** Your org of 17 across five integrated systems is also a structure. Ask what has changed since you set it, such as the mix of work, the clients or the tools. Try this: write down the trigger that would make you reorganise.
+**At work.** Your view of the US tax market is also a structure, and it goes stale. States change rules every year, such as new taxes on digital goods or software, and new rivals appear. Try this: write the trigger that would make you redraw your market map, such as a big rival being bought or a state changing how software or AI is taxed.
 
 **Quiz**
 
@@ -427,6 +449,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **The money check, at 2009 typical numbers.** A 7.6 percent rise on $0.98 is about $0.07 per case. That is small for Coke. But the bottler's profit is only $0.36 per case, so $0.07 is roughly a fifth of it. A small number for you can be a big number for your partner.
 
+**The move to grade.** Coke's CEO, Ivester, raised the concentrate price for bottlers by 7.6 percent.
+
 **My grade: D for the hike. B plus for incidence pricing.** The hike gained a little and spent a lot of trust. The fix tied Coke's price to the way bottlers actually made money.
 
 **Fix it.** Before raising a price on a partner, show them the effect on their own numbers, and share the upside when you take more.
@@ -435,7 +459,7 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **Say it out loud.** "Seven cents sounds small. For the bottler it was a fifth of their profit. Check the other side's math before you raise a price."
 
-**At work.** Before you change how you charge a client, or the way you sync prices between your portal and your ERP, show the effect on their margin per order. Then ask who is paid for volume and who is paid for mix.
+**At work.** Before you change how Avalara is priced, show what it does to a customer's cost per invoice. Some rivals sell on simple, predictable prices, so a price rise can be a gift to them. Try this: take a small online seller and a large company. Write what a 10 percent price change does to each yearly bill. Then write which one has a cheaper rival to run to.
 
 **Quiz**
 
@@ -466,6 +490,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **The idea: the price you set is not the price people see.** Retailers set shelf prices and run weekend deals. A 15 percent premium at list price turned into 50 percent on the shelf.
 
+**The move to grade.** Coke launched C2 at a list price 15 percent above regular Coke.
+
 **My grade: D.** A premium needs a product people clearly prefer. This one asked them to pay more for a trade-off in taste.
 
 **Fix it.** Test in real stores, including promotion weeks. Look at the price shoppers pay on the shelf, not the price on your sheet. Launch at parity until the product earns a premium.
@@ -474,7 +500,7 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **Say it out loud.** "We priced at 15 percent more. The shelf made it 50 percent more. I check the price the customer sees, not the price on my sheet."
 
-**At work.** In B2B you set list price, then contracts, rebates and customer price lists change it. If your portal shows a price that differs from the contract price in your ERP, trust will drop. Try this: pick five accounts and compare the price on screen to the price on the invoice.
+**At work.** A premium plan needs a result people clearly feel. If you price an AI plan above the base plan, customers must pay for the outcome, not the label. Try this: ask five customers which one tax task they would pay extra to never do again. Price that task, not the word AI.
 
 **Quiz**
 
@@ -504,6 +530,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **The idea: channel conflict.** If you compete with your customers, you hand your rival a free sales pitch. "Buy from the supplier who is not your competitor."
 
+**The move to grade.** Pepsi bought restaurant chains: Pizza Hut, then Taco Bell and KFC. That gave it a sure place to pour its drinks.
+
 **My grade: C for Pepsi's move.** The restaurants gave Pepsi a captive outlet. But they pushed other chains toward Coke and it took 11 years to unwind. Pepsi chose the better answer in 1997.
 
 **Fix it.** Keep the customer-facing business and the supply business apart from day one, or do not own both.
@@ -514,7 +542,7 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 **Say it out loud.** "Pepsi bought three restaurant chains and gave Coke a pitch: buy from the one who does not compete with you."
 
-**At work.** If your B2B portal lets a client's customers order directly, it may compete with that client's own sales reps. Decide who owns the customer before launch, and tell your client how the rep still earns.
+**At work.** Avalara sells through ERP, accounting and ecommerce partners, and also sells direct. A partner can feel threatened if your product does what they sell. An accounting firm that files returns for clients may see a filing agent as a rival. Try this: for your next AI feature, name the partner who could feel replaced. Tell them early how they still earn.
 
 **Quiz**
 
@@ -557,6 +585,8 @@ The sources differ on the Pepsi Challenge. HBS says 1974 in Dallas. The student 
 
 Convenience stores pay more than twice the supermarket price, but give only 1.24 on profit. Club stores pay less than supermarkets and give 1.37. The difference is the cost of getting the drink there. Variable profit already subtracts delivery costs.
 
+**The move to grade.** Coke and Pepsi signed direct deals with big retailers and paid them for shelf space. Local bottlers were left out of those deals.
+
 **My grade: B for the agreements.** They kept the shelf, but they pulled the bottlers out of the conversation.
 
 **Fix it.** Bring the bottler to the table. Coke moved that way with incidence pricing in case 10.
@@ -565,7 +595,7 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **Say it out loud.** "The best price is not the best profit. Club stores pay less, but they are cheaper to serve, so they earn more per case."
 
-**At work.** Do not rank your clients or order types by price. Rank them by profit after the cost to serve. For an industrial gas distributor, that means the cost of a delivery stop, not just the invoice total. Try this: pick your two biggest order types and write down what each costs to serve.
+**At work.** Do not rank customers by contract size. Rank them by profit after the cost to serve: setup, support and filing work. A giant account that needs custom work can earn less than a mid-size one. Try this: pick your two biggest customer types. Write what each costs to serve, in hours a month.
 
 **Quiz**
 
@@ -596,6 +626,8 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **The idea: the complexity tax.** Every new product brings a hidden bill at the other end of the truck. The brand margin looked great. The delivery cost ate part of it.
 
+**The move to grade.** PepsiCo pushed all 47 sizes and flavors through its bottlers.
+
 **My grade: C plus.** The product bet was right. The way it was pushed onto the system was costly.
 
 **Fix it.** Start with the few variants that carry most of the volume. Add others only when each one earns its place.
@@ -606,7 +638,7 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **Say it out loud.** "Every new product line brings a bill at the other end of the truck. I count that bill before I say yes."
 
-**At work.** You run five connected systems. Each new price list, customer rule or product variant touches the Portal, the ERP, Salesforce and the EDI mapping, and each must be tested. Try this: for the next new variation, list every place it must be set up, kept in sync and tested. That list is your complexity tax.
+**At work.** Each new tax type, state rule or product variant touches the rate content, the calculation, the filing and the certificate record. Each must be tested. Try this: for the next new rule, list every place it must be set up, kept in sync and tested. That list is your complexity tax.
 
 **Quiz**
 
@@ -640,6 +672,8 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **The idea: define the business by the need, not the product.** Pepsi saw itself as a beverage and snack company. Its 1965 merger with Frito-Lay was built on similar customers, delivery systems and marketing. In 2004 Frito-Lay was 34 percent of PepsiCo's sales and 41 percent of its operating profit. Coke saw itself as a soda company.
 
+**The move to grade.** Coke's board said no to buying Quaker Oats, the maker of Gatorade, for $15.75 billion in stock.
+
 **My grade: C for Coke's no, B plus for Pepsi's yes.** Careful, though. Hindsight is easy. The board may have been right that the price was high. The real failure is a pattern: it said no to Quaker, SoBe and Red Bull, and had no plan B for growth outside soda.
 
 **Fix it.** Say yes to smaller steps. A board that fears a big bet can still buy a small brand and learn. Set a price ceiling in advance so the board is not deciding in the heat of the moment.
@@ -648,7 +682,7 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **Say it out loud.** "Pepsi said it sold drinks and snacks. Coke said it sold soda. One of those has more room to grow."
 
-**At work.** What business are you in? Not "a portal", but "fewer calls and fewer mistakes for a distributor". That second answer lets you grow into new features. For your behavioral health platform, the same test applies: is it a chat product or a way to help someone get support sooner?
+**At work.** What business is Avalara in? "Sales tax software" is small. "Fewer tax surprises for a finance team" is bigger. The second answer lets you grow into tariffs, e-invoicing and more. Try this: write your answer in one line. Then write what a payments company like Stripe, which sells Stripe Tax, would say its business is. The gap is your strategy question.
 
 **Quiz**
 
@@ -675,6 +709,8 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **The idea: the job is bigger than the recipe.** The product was not new. The label was. Customers wanted Coke taste and less sugar without the sign on the can that said "I am on a diet". This is a Jobs To Be Done case.
 
+**The move to grade.** Coke launched Coke Zero in 2005, a zero-calorie Coke aimed at men who shunned the word diet.
+
 **My grade: A.** It found a real group the old product ignored, and gave them what they wanted in their own words.
 
 **Fix it.** Do not rely on one sweetener or one claim. Keep a second path ready, such as smaller packs or new categories, in case sweeteners come under attack.
@@ -683,7 +719,7 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **Say it out loud.** "Coke did not make a new drink. It dropped the word diet and let people buy the same taste without the label."
 
-**At work.** In your women 30+ mental health PRD, notice the words users avoid. If your first screen says a clinical label that people hide from, you may lose them at the door. Try this: collect five phrases real users use for the problem, and use those, not the clinical word.
+**At work.** Notice the words buyers avoid. A finance lead may not say "nexus" or "economic presence". They say, "Do I owe tax in Texas?" Try this: collect five phrases that customers or support calls use for the same problem. Put them next to your product and feature names. Change one name to match how they talk.
 
 **Quiz**
 
@@ -710,6 +746,8 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **The idea: distribution is not a moat on its own.** Trucks get you onto the shelf. They do not make people ask for your brand. For soda, the brand made the demand. For water, the shelf was the only difference.
 
+**The move to grade.** Pepsi launched Aquafina in 1998 and Coke launched Dasani in 1999. Both sold water through their own trucks.
+
 **My grade: C plus.** It was a fair bet and it grew fast. The mistake was thinking that a strong truck network could make a commodity into a brand.
 
 **Fix it.** Go premium or go home. Build a brand or a benefit people will pay more for. Coke's 2007 purchase of Vitaminwater's maker for $4 billion was a bet in that direction.
@@ -718,7 +756,7 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **Say it out loud.** "Coke and Pepsi had the trucks. They did not have a reason for people to ask for their water by name."
 
-**At work.** If every competitor can call the same AI model, the model is the water. Your moat has to be somewhere else: your clients' data, your workflow, your integration depth across the five systems. Try this: write one sentence on what a competitor could not copy in six months.
+**At work.** If every rival can call the same AI model, the model is the water. A general AI chatbot can answer a tax question too. Avalara's edge has to be somewhere else: current tax content, filing connections to states, integrations, the certificate record. Try this: write one sentence on what a rival or a chatbot could not copy in six months.
 
 **Quiz**
 
@@ -750,6 +788,8 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **The idea: concentration risk and partner care.** Do not put your whole region on one partner with borrowed money. And remember that a partner is a relationship, not just a contract.
 
+**The move to grade.** Pepsi backed one big bottler in Brazil, Baesa, with borrowed money.
+
 **My grade: D.** Both losses were avoidable. One partner carried too much, and Pepsi watched too little.
 
 **Fix it.** Back the partner in stages and tie each stage to results. Keep a second option. Review the partner's goals every year, especially if they are close to retiring or selling.
@@ -758,7 +798,7 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **Say it out loud.** "Pepsi put its hopes on one bottler with borrowed money. When the plants ran at a third, nobody had a plan B."
 
-**At work.** Look at your partners: your integration vendor, your ERP consultants, your key client contact. Which one would hurt most if they left? Try this: for your top three partners, write what each wants in the next three years.
+**At work.** Which dependency would hurt most if it changed? It could be a big ERP partner, a state filing portal, a data source or an AI model vendor. Some ERPs also build their own tax tools, so a partner can turn into a rival. Try this: for your top three dependencies, write what each one wants in the next three years.
 
 **Quiz**
 
@@ -789,6 +829,8 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **The idea: speed and presence in a crisis.** Hartley lists three mistakes: not taking the early signs seriously, not seeing how much proof governments would demand, and not involving the chairman soon enough. The cost of delay compounds.
 
+**The move to grade.** When people in Belgium fell sick, Coke waited for lab results and told the health minister it was a taste and color issue.
+
 **My grade: D for the first response, B for the recovery.** Lost revenue could not be fully recovered.
 
 **Fix it.** Set a trigger in advance. Two or more complaints about the same product from one area means a senior leader joins the case that day. Write a playbook before you need it.
@@ -797,7 +839,7 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **Say it out loud.** "The first complaint was ignored. The CEO took ten days to show up. Trust is lost in hours and rebuilt over years."
 
-**At work.** On your behavioral health platform, an unsafe or wrong AI reply is your Belgium. Do you have a named owner, a pause switch and a first-24-hour plan? Try this: write the three steps you would take in the first hour, and who does each.
+**At work.** A wrong rate or a failed filing hits your customer with a penalty. For an AI agent, that is your Belgium. Do you have a named owner, a pause switch and a first-24-hour plan? Try this: write the first three steps for the first hour after an agent files a wrong return, and who does each one.
 
 **Quiz**
 
@@ -824,6 +866,8 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **The idea: dominance invites scrutiny.** Coke's shares in 1998 were France 59 percent, Spain 58, Germany 55, Italy 45 and Great Britain 35. The bigger your share, the more regulators look. Pepsi used the rules as its weapon and kept its public posture quiet.
 
+**The move to grade.** While Coke was in trouble, Pepsi stayed quiet in public and took its complaint about Coke's discounts to EU regulators.
+
 **My grade: A minus for the restraint, B for the complaint.** Restraint protected the category. The complaint reached the rule-maker. Hartley warns that big firms should "tone down inclinations toward arrogance" abroad.
 
 **Fix it.** For the leader: keep your lead, but drop practices that look like blocking rivals, and prepare for audits before they arrive.
@@ -832,7 +876,7 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **Say it out loud.** "When a rival stumbles in a category we share, I do not gloat. If their fall shrinks the whole market, I lose too."
 
-**At work.** In AI for health, one company's failure damages trust for all. When a competitor slips, do not gloat in public. Prepare for the day your own share draws audits: keep your data handling, consent and logs clean now.
+**At work.** In AI for tax, one firm's public mistake can make every buyer nervous about AI tax tools. When a rival slips, do not gloat. Prepare for the day your own share draws audits: keep your sources, model logs and review records clean now. Try this: pick one AI answer. Check that you could show an auditor where it came from.
 
 **Quiz**
 
@@ -863,6 +907,8 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **The idea: buy the door, not just the room.** A local brand people already love is a door into the market. The global brand can follow.
 
+**The move to grade.** Coke bought Parle's drink brands in India, including Thums Up, and pushed Coke first.
+
 **My grade: A minus, after a bad start.** Coke wasted years pushing against what customers wanted. One caution from the same filing: HCCB's own revenue fell 9.4 percent to ₹11,549 crore in FY26. A strong brand does not guarantee a strong year.
 
 **Fix it.** Test the local brand against the global one before you cut support. Let the market, not head office, say which one leads.
@@ -871,7 +917,7 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **Say it out loud.** "Coke bought a local hero, tried to bury it, and learned the customer had already chosen."
 
-**At work.** If you inherit a tool or workflow your clients already love, ask why before you retire it. It links back to case 5: people defend what feels like theirs.
+**At work.** If customers love a tool, ask why before you replace it. Many tax teams love their spreadsheets and the state portals. These are your real rivals, and they win because they feel like the team's own. Try this: ask three finance people why they still use a spreadsheet for tax. Write what it gives them that Avalara does not.
 
 **Quiz**
 
@@ -902,6 +948,8 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **The idea: keep the core fixed, personalise the surface.** Coke changed the label, not the logo or the formula. Naming a bottle for a friend turned buying into giving.
 
+**The move to grade.** Coke kept the drink and the logo and put popular first names on its bottles.
+
 **My grade: A.** Cheap to try, easy to understand and made for sharing.
 
 **Fix it.** Only 250 names fit. Many people did not find theirs. Add ways to make it yours, such as a custom print, so more people feel included.
@@ -910,7 +958,7 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **Say it out loud.** "Coke did not change the drink or the logo. It changed the label, and people bought bottles for their friends."
 
-**At work.** Keep the back-end steady and personalise the front. In your portal, that could be showing a buyer their last order, their usual delivery site and their own name. The system stays the same. The experience feels made for them.
+**At work.** Keep the tax engine steady and personalise the front. A small online seller and a large ERP team need the same rate engine but a different first screen. Try this: pick two customer types. Write the first thing each one should see when they log in.
 
 **Quiz**
 
@@ -941,13 +989,15 @@ Convenience stores pay more than twice the supermarket price, but give only 1.24
 
 **The idea: do not borrow a cause you do not own.** A brand can stand for something. It cannot buy the right to speak for a movement.
 
+**The move to grade.** Pepsi released its 2017 ad as planned. The ad used social justice movements to sell soda.
+
 **My grade: D for the idea, A for the speed of the withdrawal.** Pepsi pulled it fast, which limited the damage.
 
 **Fix it.** Show sensitive work to the people it is about, before launch. Ask what they would feel, not whether it looks good.
 
 **Say it out loud.** "The ad looked great in the room. Nobody in the room was the person it was about."
 
-**At work.** If your behavioral health product uses emotional content, put a review gate in front of it. Include someone with lived experience of the topic. Try this: before your next campaign or message template goes live, show it to two people it describes.
+**At work.** Put a review gate in front of AI answers that customers will act on, such as "this sale is not taxable". Put a tax expert in the gate. Try this: take ten AI answers that say something is exempt or not taxable. Have a tax professional check each one. Count how many they would change.
 
 **Quiz**
 
@@ -982,6 +1032,8 @@ Coke's third quarter of 2026 was strong. Unit case volume rose 5 percent, led by
 
 **The idea: old problems return in new clothes.** Look back. Too many products (case 14), who owns the bottlers (case 9), health (case 16), a rumor that hurts trust (case 19) and the price people pay (case 11) are all back in 2025 and 2026.
 
+**The move to grade.** PepsiCo agreed with the investor Elliott to cut about 20 percent of its U.S. products and lower prices on core brands.
+
 **My grade: B for Pepsi's reset, too early to say.** The cuts and price moves answer the right problems. The proof will be in volume.
 
 **The number to notice.** Coke's 2026 operating margin of 33.4 percent sits close to the 32 percent a concentrate maker earned in the HBS case. The model has been stable for 17 years. The growth, though, comes from outside North America.
@@ -990,7 +1042,7 @@ Coke's third quarter of 2026 was strong. Unit case volume rose 5 percent, led by
 
 **Say it out loud.** "Same fight, new year. Pepsi is trimming products and cutting prices. Coke is growing abroad, with trouble at home."
 
-**At work.** When a strategy comes back around, ask what changed and what did not. That is what an executive does in a review: not "what is new", but "what is the old problem wearing".
+**At work.** When a strategy comes back around, ask what changed and what did not. In US tax the old problem stays the same: thousands of rules that change often. What changes is who tries to solve it: new AI startups, payment platforms and ERPs. Try this: write one line on what has not changed in US tax. Write another on what the old problem is wearing today.
 
 **Quiz**
 

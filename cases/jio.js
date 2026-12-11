@@ -67,9 +67,15 @@ window.CASES.push({
   },
 
   grade: {
-    question: "Grade Jio's move.",
-    options: ["A", "B", "C", "D"],
-    why: "Say why in two lines.",
+    move: "In 2016 Jio launched a new 4G network. It gave calls away free and charged for data instead.",
+    question: "How good was this move? Pick a letter, then say why in two lines.",
+    options: [
+      { id: "A", label: "A. Great move. It worked, and the edge should last." },
+      { id: "B", label: "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost." },
+      { id: "C", label: "C. Mixed. It helped for a while, then caused trouble." },
+      { id: "D", label: "D. Weak move. It failed or did damage." }
+    ],
+    why: "Say why in two lines. Did it work? Will the edge last?",
     oneView: "My grade: A minus. Jio changed what people pay for, from calls to data, and weak rivals could not keep up. The minus is that this move needs very deep pockets."
   },
 
@@ -90,7 +96,7 @@ window.CASES.push({
     { q: "Mergers mainly changed which force?", options: ["Substitutes", "Rivalry between existing players", "Supplier power"], answer: 1, why: "Fewer players means a different kind of fight." }
   ],
 
-  atWork: "Pick one product you work on. Write which of the three ways it uses to win. Then write one thing you should say no to because of it.",
+  atWork: "Pick one Avalara product you work on, such as filing or exemption certificates. Write how it wins: cheapest, different or built for a niche. Now imagine a small rival cutting price hard, the way Jio did. Try this: write the one customer group you would protect and the one you would let go.",
 
   sources: [
     { label: "Jio media release, 2 September 2016", url: "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-02092016.pdf" },

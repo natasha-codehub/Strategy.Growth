@@ -59,6 +59,8 @@ There are also 85 new quiz questions in `cola-quizzes.js`, in the same four sets
 
 Every option in a case has two short lines, `case` and `believe`. The app shows them in a yellow box when you tap the option, with no labels. How to write them is in the learning plan in the Strategy Growth project, under "Writing the options".
 
+The "Grade it" step has a `move` (the exact thing the company did) and four labelled grades, A to D. The scale is the same in every case. "Try it at work" (`atWork`) is written for a Senior AI PM at Avalara, with US tax and Avalara's direct and indirect competitors in mind. Both are described in the learning plan, under "Writing the Grade it step" and "Writing Try it at work".
+
 The full text, with sources and notes on how far to trust each one, is in `docs/cola-wars-case-bank.md`.
 
 ## Run it

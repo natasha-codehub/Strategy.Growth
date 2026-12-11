@@ -25,14 +25,27 @@ window.CASES.push({
     "what": "The smaller player does not fight on the leader's ground. It finds one clear reason to try you that is costly for the leader to match."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Pepsi sold a 12 oz bottle for the same nickel Coke charged for its 6.5 oz bottle.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: B. It saved Pepsi. But price is the easiest edge to copy. It got people in the door and gave them no reason to stay. Pepsi built that reason later (case 3)."
   },
   "fix": {
@@ -43,7 +56,7 @@ window.CASES.push({
   },
   "lenses": "Porter: Pepsi chose value over different. That is fine to start and risky to live in. Playing to Win: it only works if Pepsi can still make money at 12 oz for a nickel.",
   "sayItOut": "\"When I am the smaller player, I do not copy the leader. I give people one clear reason to try me that is costly for the leader to match.\"",
-  "atWork": "If your buyers already order by phone or EDI, \"a little better\" will not move them. A wedge they feel in one use will. Try this: name the one thing your portal does in 30 seconds that the phone cannot, such as reordering the last order in one click.",
+  "atWork": "Smaller rivals such as Anrok and Numeral go after a small group of buyers, like software companies. They do not fight Avalara on everything. They give one clear reason to try them. Try this: read one rival's homepage. Write the one reason they give to try them. Then write what it would cost Avalara to match it.",
   "happened": [
     "Pepsi sold a 12 oz bottle for the same nickel. Its radio jingle said you got twice as much for a nickel. Business picked up."
   ],
@@ -140,14 +153,27 @@ window.CASES.push({
     "what": "Coke guarded the one thing nobody could copy (the formula and the brand) and let partners carry the heavy work (bottles, trucks, plants). Reach became its moat."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Coke gave local owners the right to bottle and sell its drink, starting with a nominal one dollar, so other people paid for the plants.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: A, with a catch. It scaled the brand very fast with little of Coke's own money. The catch: the 1899 contract fixed the price and had no way to change it, even when ingredient costs moved. Coke fought its bottlers over it for decades, and the contract was reopened in 1921, 1978 and 1987."
   },
   "fix": {
@@ -158,7 +184,7 @@ window.CASES.push({
   },
   "lenses": "Playing to Win: it works only if bottlers have the money and the hunger to invest. 7 Powers: this is scale and reach built over decades, which is why it is hard to copy.",
   "sayItOut": "\"Coke kept the formula in a vault and gave away the trucks. I ask what we must hold tight and what partners can carry.\"",
-  "atWork": "You run five systems: Portal, ERP, Salesforce, Atlas and EDI. Ask the same split. What must you own tightly, such as the pricing rules and the customer record? What can a partner system carry? And write the rules for how the numbers can change before you sign the contract, not after.",
+  "atWork": "Avalara owns the tax rules, the rates and the filing record. Partners such as ERP, billing and ecommerce platforms carry the checkout and the invoice. What must Avalara own tightly? What can a partner carry? Try this: list your top three integrations. For each one, write who owns the customer and who owns the data.",
   "happened": [
     "Candler gave the first bottling franchise for a nominal one dollar. By 1910 Coke had 370 franchisees. Later, Robert Woodruff pushed bottlers to put the drink \"in arm's reach of desire\". Coke pioneered open-top coolers, automatic dispensers and vending machines. In World War II, Coke promised every soldier a bottle for five cents, wherever he was. The U.S. government set up 64 bottling plants overseas for it. That helped Coke dominate Europe and Asia after the war. Meanwhile the formula stayed in a bank vault in Atlanta."
   ],
@@ -266,14 +292,27 @@ window.CASES.push({
     "what": "If the leader owns the past, take the present. Notice the clever part: \"young at heart\" is a mindset, not an age. A mindset is a bigger market than a birth year."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Pepsi aimed its brand at the young and the young at heart with the Pepsi Generation campaign.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: A minus. It gave Pepsi a clear place in people's heads. The cost: youth keeps moving. Each new generation must be won again. The student paper counts more than ten Pepsi logo changes, and the HBS case says the 2008 rebrand could cost over $1 billion."
   },
   "fix": {
@@ -284,7 +323,7 @@ window.CASES.push({
   },
   "lenses": "Porter: different, not cheapest. Jobs To Be Done: people hire Pepsi to feel part of what is happening now.",
   "sayItOut": "\"If the leader owns the past, I take the present. And I describe my customer by how they think, not by their age.\"",
-  "atWork": "In your women 30+ mental health PRD, ask whether \"30+\" is the real user or just a label. A mindset, such as being tired of being told to self-care, may describe the user better than an age band does.",
+  "atWork": "Do not group tax buyers only by company size. A small seller and a big company can feel the same pain on the same day. Think in moments: a letter from a state, a launch in a new state, an audit notice. Try this: take one customer group your team uses and replace it with a moment. Write what that buyer needs in the first week.",
   "happened": [
     "Pepsi launched \"Pepsi Generation\", aimed at the young and the \"young at heart\". The campaign caught the baby boomers and their idealism. It helped narrow Coke's lead to about 2 to 1. Pepsi tied itself to youth and energy, which was the biggest group of soda buyers."
   ],
@@ -381,14 +420,27 @@ window.CASES.push({
     "what": "Do not argue that you are better. Let the customer find out, in a small market where a loss is cheap. Then scale what works."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Pepsi ran blind taste tests in public, with no labels on the cups.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: A. The proof was simple, visible and hard to answer with ads. One caution, shown in case 5: a sip is not a full can."
   },
   "fix": {
@@ -399,7 +451,7 @@ window.CASES.push({
   },
   "lenses": "Good Strategy Bad Strategy: the problem is that people buy Coke from habit and availability, not taste. The rule is to make people judge without the label. The actions are blind tests, TV, and local rollout.",
   "sayItOut": "\"Pepsi did not say it was better. It let people find out in a small town, then scaled what worked.\"",
-  "atWork": "This is an eval. Take two versions of an AI answer or a prompt, strip the labels, and ask three real users which one they trust. Do it before you argue about it in a meeting. Then ask a harder follow-up, such as which one they would use again tomorrow.",
+  "atWork": "This is an eval. Take ten real US tax questions. Get an answer from Avalara, from a rival and from a general AI chatbot. Remove the names. Ask two tax pros which answer they would trust, and which one they would show an auditor. Try this: do it before you argue about it in a meeting.",
   "happened": [
     "Pepsi ran blind taste tests, with no labels on the cups. Many people picked Pepsi. Sales in Dallas shot up, and Pepsi took the Challenge national. Coke fought back with rebates, price cuts and ads that questioned the tests. In 1979 Pepsi passed Coke in food store sales for the first time. At a bottlers' meeting that year, Coke's president accidentally said the word \"Pepsi\". Coke's own tests gave the same result."
   ],
@@ -510,14 +562,27 @@ window.CASES.push({
     "what": "Asking \"do you like the new one?\" is the wrong question. The right question is \"what if the old one is gone?\" Hartley names three research flaws: testers were not told that choosing one cola meant losing the other, only 30,000 to 40,000 of the nearly 200,000 testers tried the final formula, and no one measured how strongly people felt about Coke as a symbol."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Coke replaced its old formula with a sweeter new one.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: C. The research was a D and the recovery was an A. The recovery worked because Coke listened, apologised and brought the original back fast. Hartley asks whether Coke planned it as a stunt. Nothing in these sources shows that it did."
   },
   "fix": {
@@ -528,7 +593,7 @@ window.CASES.push({
   },
   "lenses": "Playing to Win: it works only if a sip test predicts what people do with a full can and a lifetime habit. It did not.",
   "sayItOut": "\"Coke asked if people liked the new taste. It should have asked what they would lose if the old one went away.\"",
-  "atWork": "Before you turn off an old ordering path for long-time B2B customers, do not ask if they like the new portal. Ask what they would lose if the old way disappeared. Then run both for a while and watch who goes back.",
+  "atWork": "Before you move customers from a familiar way to an AI agent, do not ask if they like it. Ask what they would lose. A tax manager signs the return and carries the risk. They may not hand it over on day one. Try this: run the agent and the old way side by side for one filing cycle. Watch who goes back.",
   "happened": [
     "Goizueta said yes to replacing it. Within weeks, calls came in at 5,000 a day, plus angry letters. People spoke of Coke as an old friend who had betrayed them. Even Goizueta's father spoke out against it. On July 11, three months later, Coke brought the old taste back as Coca-Cola Classic. Classic outsold New Coke by more than 2 to 1. For the full year, sales rose 10 percent and profits 9 percent. By 1988 Coke held 40 percent of the U.S. market to Pepsi's 31 percent."
   ],
@@ -636,14 +701,27 @@ window.CASES.push({
     "what": "A trusted name gives a new product a head start. The risk is that the new product can hurt the old one."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Coke put its famous name on a second drink and launched Diet Coke in 1982.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: A. Look at the HBS table. The flagship Coke fell from 28.4 percent of U.S. volume in 1970 to 17.0 percent in 2009. Diet Coke grew from nothing to 9.9 percent. Coke Company's total share still rose from 34.7 to 41.9 percent. The new line caught what the old one lost."
   },
   "fix": {
@@ -654,7 +732,7 @@ window.CASES.push({
   },
   "lenses": "Product strategy: is it valuable (people want it), viable (the business works) and feasible? Playing to Win: the Coke name must carry trust to a new use without confusing the core.",
   "sayItOut": "\"Diet Coke borrowed the trust of the Coke name. The flagship shrank, but the company grew because the new line caught what the old one lost.\"",
-  "atWork": "When you add a new feature under an existing product name, ask what trust it borrows and what it could damage. Track the old feature's usage after launch, not just the new one's.",
+  "atWork": "The Avalara name stands for accurate tax. A new AI feature borrows that trust, and one wrong answer spends it. Try this: for your next AI feature, write what trust it borrows and the one failure that would hurt the old product. After launch, track the old product's usage too, not only the new one's.",
   "happened": [
     "Coke launched Diet Coke in 1982. It was the first time the Coke name went on another product. It became the most successful consumer product launch of the 1980s. Within a few years it was the top diet soda in the U.S. and the third-largest soft drink. By 2009 diet drinks were 30 percent of the soda market, up from 24 percent ten years earlier."
   ],
@@ -752,14 +830,27 @@ window.CASES.push({
   },
   "trap": "The bottler earns more dollars per case ($0.36 against $0.30). That looks better until you count the trucks, plants and people it needs to earn them. Dollars per case is not margin, and margin is not return on capital.",
   "grade": {
-    "question": "Grade the move.",
+    "move": "Coke and Pepsi kept the syrup and brand business and left the plants and trucks to their bottlers.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: A for the model. The brand owner keeps four times the margin on far less machinery."
   },
   "fix": {
@@ -770,7 +861,7 @@ window.CASES.push({
   },
   "lenses": "Porter: the bottler sits between two strong forces, a powerful supplier of syrup and powerful retail buyers. That squeeze is why it earns 8 percent.",
   "sayItOut": "\"The brand owner kept 32 cents of every dollar. The bottler kept 8. I ask where my product sits in that chain.\"",
-  "atWork": "In your B2B eCommerce platform, who earns the margin and who carries the load? If your portal makes a distributor's staff work harder, they will go back to the phone. Try this: ask one distributor what a single order costs them to place today, in minutes.",
+  "atWork": "Look at who earns the margin and who carries the load. Software and content are light. Filing work, chasing certificates and advice carry people and hours. Accounting firms and big advisors carry that load today. Try this: list what a tax team pays for. Mark each item light or heavy. Write which half Avalara wants to own.",
   "happened": [
     "The HBS case gives typical numbers per case of soda. The concentrate maker sells at $0.98 a case. Its cost is $0.22, so gross profit is $0.76, which is 78 percent. After marketing ($0.21) and overhead ($0.24) it keeps $0.30, a 32 percent operating margin. The bottler sells at $4.63 a case. Its cost is $2.67, so gross profit is $1.97, or 42 percent. Delivery alone eats $0.85. It keeps $0.36, an 8 percent margin."
   ],
@@ -882,14 +973,27 @@ window.CASES.push({
     "what": "Fix the weak part, then move it into its own company so the brand company stays lean and the numbers look clean."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "In 1986 Coke sold 51 percent of its bottling arm to the public and kept the rest, in a new company called Coca-Cola Enterprises.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: A minus. Look at Exhibit 3a. In 1995 Coke's long-term debt was 7.6 percent of assets. Pepsi's was 35.9 percent, because Pepsi still owned bottlers. The catch: Coke still depended on CCE to do the work. By 2009 CCE handled about 75 percent of Coke's North American bottle and can volume, and its margin was 7 percent."
   },
   "fix": {
@@ -900,7 +1004,7 @@ window.CASES.push({
   },
   "lenses": "Playing to Win: it works only if CCE runs well, and Coke can leave the heavy work to it. Financial: lean books raise return on equity but hide dependence.",
   "sayItOut": "\"Coke fixed the weak bottlers, then put them in their own company. The brand stayed light and the heavy work sat somewhere else.\"",
-  "atWork": "Look at your five systems. Which one is the heavy engine, and which one is the brain? If the engine is slow and you cannot change it, spin the work out behind a clean interface, like your Atlas middleware. Try this: draw the boundary where your team owns the rules and a partner owns the heavy lifting.",
+  "atWork": "Filing in thousands of state and local places is the heavy engine. The tax rules and content are the brain. Could a partner, such as an accounting firm, carry some of the heavy work while Avalara owns the rules? Try this: draw a line down a page. On the left write what only Avalara should own. On the right write what a partner could carry.",
   "happened": [
     "In 1986 Coke created Coca-Cola Enterprises (CCE). It sold 51 percent to the public and kept the rest. Holding a minority stake let Coke keep CCE's financial statements separate from its own. CCE merged small territories, cut its workforce by 20 percent and built big automated lines. Don Keough said Coke had become \"an investment banking firm specializing in bottler deals\". In 1997 alone Coke put together more than $7 billion of such deals. Pepsi did the same later and listed Pepsi Bottling Group in 1999, keeping 35 percent."
   ],
@@ -1002,14 +1106,27 @@ window.CASES.push({
     "what": "Your structure is a bet on what you sell. When the mix changes, the structure has to change. Soda suited a model of franchised bottlers. A wider mix of drinks did not."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "In 2009 and 2010 Pepsi and Coke bought their biggest bottlers back.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: B. The 2010 buyback fit the market it faced. But the same two companies are now moving the other way. That tells you a structure is never final."
   },
   "fix": {
@@ -1020,7 +1137,7 @@ window.CASES.push({
   },
   "lenses": "Good Strategy Bad Strategy: diagnose first (mix and retailers changed), then pick the structure. Porter: retailer power pushed the brand owners to the table directly.",
   "sayItOut": "\"Coke and Pepsi sold their bottlers, bought them back, and are now looking at selling them again. Structure is a bet that has an expiry date.\"",
-  "atWork": "Your org of 17 across five integrated systems is also a structure. Ask what has changed since you set it, such as the mix of work, the clients or the tools. Try this: write down the trigger that would make you reorganise.",
+  "atWork": "Your view of the US tax market is also a structure, and it goes stale. States change rules every year, such as new taxes on digital goods or software, and new rivals appear. Try this: write the trigger that would make you redraw your market map, such as a big rival being bought or a state changing how software or AI is taxed.",
   "happened": [
     "In 2009 Pepsi announced it would buy PBG and PepsiAmericas for $7.8 billion, gathering over 80 percent of its North American beverage business under one roof. In February 2010 Coke, the loyal defender of franchising, bought CCE's North American operations. About 90 percent of Coke's North American business came back under its control. CCE took Coke's bottling in Norway and Sweden in return.",
     "The pendulum swung back. In September 2025 activist investor Elliott took a stake of about $4 billion in PepsiCo and pressed it to consider refranchising or spinning off its North American bottling. PepsiCo said it was evaluating \"an integrated model\" and agreed on December 8, 2025 to cut about 20 percent of its U.S. products and review its North American supply chain, with results due late 2026. Coke, for its part, sold a 40 percent stake in its Indian bottler's parent to the Jubilant Bhartia Group and filed draft IPO papers in November 2026. A trade report also mentions a plan to refranchise Coca-Cola Beverages Africa."
@@ -1118,14 +1235,27 @@ window.CASES.push({
     "what": "A flat syrup price paid Coke for volume. Bottlers earned from package mix and where the drink was sold. The two sides were chasing different numbers. Incidence pricing lined them up."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Coke's CEO, Ivester, raised the concentrate price for bottlers by 7.6 percent.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: D for the hike. B plus for incidence pricing. The hike gained a little and spent a lot of trust. The fix tied Coke's price to the way bottlers actually made money."
   },
   "fix": {
@@ -1136,7 +1266,7 @@ window.CASES.push({
   },
   "lenses": "Porter: Coke was a strong supplier, but bottlers had weapons. They could change shelf prices and refuse new products.",
   "sayItOut": "\"Seven cents sounds small. For the bottler it was a fifth of their profit. Check the other side's math before you raise a price.\"",
-  "atWork": "Before you change how you charge a client, or the way you sync prices between your portal and your ERP, show the effect on their margin per order. Then ask who is paid for volume and who is paid for mix.",
+  "atWork": "Before you change how Avalara is priced, show what it does to a customer's cost per invoice. Some rivals sell on simple, predictable prices, so a price rise can be a gift to them. Try this: take a small online seller and a large company. Write what a 10 percent price change does to each yearly bill. Then write which one has a cheaper rival to run to.",
   "happened": [
     "Ivester raised it. Bottlers were furious and complained to the board, and Ivester resigned late in 1999. His successor, Douglas Daft, tried to repair things, but relations got worse. Bottlers raised shelf prices sharply, which hurt Coke's sales but lifted their own profit. Some refused to carry Coke's new niche drinks, Mad River teas and Planet Java coffee, which flopped and were phased out in 2003. Then Coke changed the deal. It moved to \"incidence pricing\", where the syrup price varies by channel and by package. By 2009 about 90 percent of its volume used it, with multi-year price deals instead of yearly fights.",
     "The money check, at 2009 typical numbers. A 7.6 percent rise on $0.98 is about $0.07 per case. That is small for Coke. But the bottler's profit is only $0.36 per case, so $0.07 is roughly a fifth of it. A small number for you can be a big number for your partner."
@@ -1247,14 +1377,27 @@ window.CASES.push({
     "what": "Retailers set shelf prices and run weekend deals. A 15 percent premium at list price turned into 50 percent on the shelf."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Coke launched C2 at a list price 15 percent above regular Coke.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: D. A premium needs a product people clearly prefer. This one asked them to pay more for a trade-off in taste."
   },
   "fix": {
@@ -1265,7 +1408,7 @@ window.CASES.push({
   },
   "lenses": "Blue Ocean: C2 raised one factor (fewer calories) without dropping anything. Compare Coke Zero in case 16: it dropped the \"diet\" label and kept the Coke taste.",
   "sayItOut": "\"We priced at 15 percent more. The shelf made it 50 percent more. I check the price the customer sees, not the price on my sheet.\"",
-  "atWork": "In B2B you set list price, then contracts, rebates and customer price lists change it. If your portal shows a price that differs from the contract price in your ERP, trust will drop. Try this: pick five accounts and compare the price on screen to the price on the invoice.",
+  "atWork": "A premium plan needs a result people clearly feel. If you price an AI plan above the base plan, customers must pay for the outcome, not the label. Try this: ask five customers which one tax task they would pay extra to never do again. Price that task, not the word AI.",
   "happened": [
     "Within a few weeks, sales fell almost 60 percent. On shelves C2 sometimes cost 50 percent more than regular Coke, especially on weekends when regular soda was on promotion. Many drinkers also disliked the taste, finding it flat or with an aftertaste. Coke stopped the premium pricing, but sales stayed weak."
   ],
@@ -1362,14 +1505,27 @@ window.CASES.push({
     "what": "If you compete with your customers, you hand your rival a free sales pitch. \"Buy from the supplier who is not your competitor.\""
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Pepsi bought restaurant chains: Pizza Hut, then Taco Bell and KFC. That gave it a sure place to pour its drinks.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: C for Pepsi's move. The restaurants gave Pepsi a captive outlet. But they pushed other chains toward Coke and it took 11 years to unwind. Pepsi chose the better answer in 1997."
   },
   "fix": {
@@ -1380,7 +1536,7 @@ window.CASES.push({
   },
   "lenses": "Porter: the buyer had power, so a rebate won the account. Playing to Win: where to play was the big national chains, and how to win was price, service and not competing with them.",
   "sayItOut": "\"Pepsi bought three restaurant chains and gave Coke a pitch: buy from the one who does not compete with you.\"",
-  "atWork": "If your B2B portal lets a client's customers order directly, it may compete with that client's own sales reps. Decide who owns the customer before launch, and tell your client how the rep still earns.",
+  "atWork": "Avalara sells through ERP, accounting and ecommerce partners, and also sells direct. A partner can feel threatened if your product does what they sell. An accounting firm that files returns for clients may see a filing agent as a rival. Try this: for your next AI feature, name the partner who could feel replaced. Tell them early how they still earn.",
   "happened": [
     "Coke persuaded Wendy's and Burger King to switch to Coke. Pepsi spun off the restaurants in 1997 as Tricon, but the pouring rights stayed split along the old lines. In 2009 Pepsi served all Taco Bell and KFC outlets and most Pizza Hut ones. Coke held Burger King and McDonald's, the largest national account by sales. Coke led the channel with 69 percent of national pouring rights, Pepsi had 20 percent and Dr Pepper Snapple 11 percent.",
     "The money check. Burger King paid about $6.20 a gallon for Coke syrup in 1999, but got a rebate of about $1.45 a gallon. That is about 23 percent. In fountain deals, the list price is only the start."
@@ -1546,14 +1702,27 @@ window.CASES.push({
     ]
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Coke and Pepsi signed direct deals with big retailers and paid them for shelf space. Local bottlers were left out of those deals.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: B for the agreements. They kept the shelf, but they pulled the bottlers out of the conversation."
   },
   "fix": {
@@ -1564,7 +1733,7 @@ window.CASES.push({
   },
   "lenses": "Porter: buyer power. When ten buyers take 40 percent of your volume, they set the terms.",
   "sayItOut": "\"The best price is not the best profit. Club stores pay less, but they are cheaper to serve, so they earn more per case.\"",
-  "atWork": "Do not rank your clients or order types by price. Rank them by profit after the cost to serve. For an industrial gas distributor, that means the cost of a delivery stop, not just the invoice total. Try this: pick your two biggest order types and write down what each costs to serve.",
+  "atWork": "Do not rank customers by contract size. Rank them by profit after the cost to serve: setup, support and filing work. A giant account that needs custom work can earn less than a mid-size one. Try this: pick your two biggest customer types. Write what each costs to serve, in hours a month.",
   "happened": [
     "Brand owners signed customer development agreements. They paid retailers funds for marketing and other purposes in return for shelf space. Local bottlers, who had always owned the store relationship, felt left out. That pressure fed the buybacks in case 9."
   ],
@@ -1674,14 +1843,27 @@ window.CASES.push({
     "what": "Every new product brings a hidden bill at the other end of the truck. The brand margin looked great. The delivery cost ate part of it."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "PepsiCo pushed all 47 sizes and flavors through its bottlers.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: C plus. The product bet was right. The way it was pushed onto the system was costly."
   },
   "fix": {
@@ -1692,7 +1874,7 @@ window.CASES.push({
   },
   "lenses": "Product strategy: viable and feasible are tests too, not just valuable. A product people want can still be one the system cannot carry.",
   "sayItOut": "\"Every new product line brings a bill at the other end of the truck. I count that bill before I say yes.\"",
-  "atWork": "You run five connected systems. Each new price list, customer rule or product variant touches the Portal, the ERP, Salesforce and the EDI mapping, and each must be tested. Try this: for the next new variation, list every place it must be set up, kept in sync and tested. That list is your complexity tax.",
+  "atWork": "Each new tax type, state rule or product variant touches the rate content, the calculation, the filing and the certificate record. Each must be tested. Try this: for the next new rule, list every place it must be set up, kept in sync and tested. That list is your complexity tax.",
   "happened": [
     "The bottlers' bills climbed. Small-volume products meant \"split pallets\", where one pallet holds more than one product, which costs more to load and deliver. The case notes the direct-store-door model works best with high-volume items. Some of Coke's biggest bottlers saw cost of goods sold plus operating costs reach 90 percent of sales, the highest in more than two decades. Brand owners also shipped some new drinks straight to retailer warehouses, which bypassed bottlers. All of that fed the buybacks in case 9.",
     "In its December 2025 agreement with the investor Elliott, PepsiCo committed to cut about 20 percent of its U.S. products. The same problem came back 15 years later."
@@ -1803,14 +1985,27 @@ window.CASES.push({
     "what": "Pepsi saw itself as a beverage and snack company. Its 1965 merger with Frito-Lay was built on similar customers, delivery systems and marketing. In 2004 Frito-Lay was 34 percent of PepsiCo's sales and 41 percent of its operating profit. Coke saw itself as a soda company."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Coke's board said no to buying Quaker Oats, the maker of Gatorade, for $15.75 billion in stock.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: C for Coke's no, B plus for Pepsi's yes. Careful, though. Hindsight is easy. The board may have been right that the price was high. The real failure is a pattern: it said no to Quaker, SoBe and Red Bull, and had no plan B for growth outside soda."
   },
   "fix": {
@@ -1821,7 +2016,7 @@ window.CASES.push({
   },
   "lenses": "Playing to Win: \"where to play\" was too narrow. Porter: a single-product company is exposed to substitutes, as case 16 shows.",
   "sayItOut": "\"Pepsi said it sold drinks and snacks. Coke said it sold soda. One of those has more room to grow.\"",
-  "atWork": "What business are you in? Not \"a portal\", but \"fewer calls and fewer mistakes for a distributor\". That second answer lets you grow into new features. For your behavioral health platform, the same test applies: is it a chat product or a way to help someone get support sooner?",
+  "atWork": "What business is Avalara in? \"Sales tax software\" is small. \"Fewer tax surprises for a finance team\" is bigger. The second answer lets you grow into tariffs, e-invoicing and more. Try this: write your answer in one line. Then write what a payments company like Stripe, which sells Stripe Tax, would say its business is. The gap is your strategy question.",
   "happened": [
     "The board overruled Daft and called the price too expensive. PepsiCo took Quaker instead in 2001. Later Coke spent two years negotiating for the juice company SoBe and then walked away. Pepsi bought it in weeks. CEO Neville Isdell passed on the energy drink Red Bull, believing in soda and its 30 percent margins. By the Hartley book's 2004 numbers, Coke had five-year average sales growth of 2 percent and earnings growth of 4 percent. Pepsi had 4 and 12 percent."
   ],
@@ -1920,14 +2115,27 @@ window.CASES.push({
     "what": "The product was not new. The label was. Customers wanted Coke taste and less sugar without the sign on the can that said \"I am on a diet\". This is a Jobs To Be Done case."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Coke launched Coke Zero in 2005, a zero-calorie Coke aimed at men who shunned the word diet.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: A. It found a real group the old product ignored, and gave them what they wanted in their own words."
   },
   "fix": {
@@ -1938,7 +2146,7 @@ window.CASES.push({
   },
   "lenses": "Jobs To Be Done: the job is \"let me enjoy it without feeling judged\". Blue Ocean: it dropped the \"diet\" word and raised the identity of the product.",
   "sayItOut": "\"Coke did not make a new drink. It dropped the word diet and let people buy the same taste without the label.\"",
-  "atWork": "In your women 30+ mental health PRD, notice the words users avoid. If your first screen says a clinical label that people hide from, you may lose them at the door. Try this: collect five phrases real users use for the problem, and use those, not the clinical word.",
+  "atWork": "Notice the words buyers avoid. A finance lead may not say \"nexus\" or \"economic presence\". They say, \"Do I owe tax in Texas?\" Try this: collect five phrases that customers or support calls use for the same problem. Put them next to your product and feature names. Change one name to match how they talk.",
   "happened": [
     "Coke launched Coke Zero, \"real Coca-Cola taste with zero calories\". It aimed at younger men who shunned the diet label. It grew at double digits every year after launch and became the most successful new soda of the second half of the decade. Coke's 2009 annual report listed obesity and health concerns as its number one risk. By 2009 U.S. consumption had dropped to 46 gallons per person. Meanwhile both companies built stevia sweeteners, approved in 2008, and Pepsi swapped corn syrup for sugar in its Throwback drinks."
   ],
@@ -2036,14 +2244,27 @@ window.CASES.push({
     "what": "Trucks get you onto the shelf. They do not make people ask for your brand. For soda, the brand made the demand. For water, the shelf was the only difference."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Pepsi launched Aquafina in 1998 and Coke launched Dasani in 1999. Both sold water through their own trucks.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: C plus. It was a fair bet and it grew fast. The mistake was thinking that a strong truck network could make a commodity into a brand."
   },
   "fix": {
@@ -2054,7 +2275,7 @@ window.CASES.push({
   },
   "lenses": "7 Powers: what here is hard to copy? Not the water. Porter: easy entry, strong buyers and cheap substitutes (tap), which is why margins fell.",
   "sayItOut": "\"Coke and Pepsi had the trucks. They did not have a reason for people to ask for their water by name.\"",
-  "atWork": "If every competitor can call the same AI model, the model is the water. Your moat has to be somewhere else: your clients' data, your workflow, your integration depth across the five systems. Try this: write one sentence on what a competitor could not copy in six months.",
+  "atWork": "If every rival can call the same AI model, the model is the water. A general AI chatbot can answer a tax question too. Avalara's edge has to be somewhere else: current tax content, filing connections to states, integrations, the certificate record. Try this: write one sentence on what a rival or a chatbot could not copy in six months.",
   "happened": [
     "Both became leading brands, using their distribution. Water rose from 7 percent of U.S. non-alcoholic refreshment volume in 2000 to 20 percent in 2009. Then the downturn hit. Price-sensitive shoppers moved to private label and tap water. They showed little brand loyalty compared with soda. Environmentalists attacked plastic bottles. Bottled water started to produce negative operating margins. Coke's share of bottled water slid from 22 percent in 2004 to 15 percent in 2009. Pepsi's went from 14 to 11. Nestle Pure Life, a rival water brand, went from 0.8 percent to 3.2 percent share in the HBS brand table."
   ],
@@ -2154,14 +2375,27 @@ window.CASES.push({
     "what": "Do not put your whole region on one partner with borrowed money. And remember that a partner is a relationship, not just a contract."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Pepsi backed one big bottler in Brazil, Baesa, with borrowed money.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: D. Both losses were avoidable. One partner carried too much, and Pepsi watched too little."
   },
   "fix": {
@@ -2172,7 +2406,7 @@ window.CASES.push({
   },
   "lenses": "Playing to Win: it requires a partner who can win in small shops, not just in plants. Good Strategy Bad Strategy: the plan had ambition but no clear diagnosis of why Coke was strong.",
   "sayItOut": "\"Pepsi put its hopes on one bottler with borrowed money. When the plants ran at a third, nobody had a plan B.\"",
-  "atWork": "Look at your partners: your integration vendor, your ERP consultants, your key client contact. Which one would hurt most if they left? Try this: for your top three partners, write what each wants in the next three years.",
+  "atWork": "Which dependency would hurt most if it changed? It could be a big ERP partner, a state filing portal, a data source or an AI model vendor. Some ERPs also build their own tax tools, so a partner can turn into a rival. Try this: for your top three dependencies, write what each one wants in the next three years.",
   "happened": [
     "Coke spent heavily on marketing and cold-drink equipment for its best customers, so Baesa was shut out of the small shops where bottlers earn the most. Roberto Goizueta also used his Latin American background to get Argentina to cut its tax on cola from 24 percent to 4 percent, which hurt Baesa because it earned most of its profit from non-cola drinks. By early 1996 the new Brazilian plants ran at a third of capacity. Baesa lost $300 million in the first half of 1996. Pepsi added another $40 million. Beach was removed on May 9.",
     "A second loss, in Venezuela. Oswaldo Cisneros, head of one of Pepsi's oldest foreign bottlers, felt Pepsi stopped paying attention after Roger Enrico moved up. When he wanted to sell, Pepsi offered to buy only 10 percent. Coke gave him red-carpet treatment and agreed to pay an estimated $500 million for 50 percent. By 1996 Coke held 49 percent of the world market in Hartley's table, Pepsi 17 percent."
@@ -2283,14 +2517,27 @@ window.CASES.push({
     "what": "Hartley lists three mistakes: not taking the early signs seriously, not seeing how much proof governments would demand, and not involving the chairman soon enough. The cost of delay compounds."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "When people in Belgium fell sick, Coke waited for lab results and told the health minister it was a taste and color issue.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: D for the first response, B for the recovery. Lost revenue could not be fully recovered."
   },
   "fix": {
@@ -2301,7 +2548,7 @@ window.CASES.push({
   },
   "lenses": "Customer trust is the asset. In Hartley's words, media coverage fanned the fear, which is why speed matters.",
   "sayItOut": "\"The first complaint was ignored. The CEO took ten days to show up. Trust is lost in hours and rebuilt over years.\"",
-  "atWork": "On your behavioral health platform, an unsafe or wrong AI reply is your Belgium. Do you have a named owner, a pause switch and a first-24-hour plan? Try this: write the three steps you would take in the first hour, and who does each.",
+  "atWork": "A wrong rate or a failed filing hits your customer with a penalty. For an AI agent, that is your Belgium. Do you have a named owner, a pause switch and a first-24-hour plan? Try this: write the first three steps for the first hour after an agent files a wrong return, and who does each one.",
   "happened": [
     "Coke told the health minister that the cause was a \"deviation in taste and color\" that did not threaten health. During the meeting, news came that fifteen more students were sick. France banned products from its Dunkirk plant. Belgium and France lifted some bans on June 17, but kept them on Coke, Sprite and Fanta. About 14 million cases were recalled across five countries. Coke was estimated to lose $3.4 million a day. Ivester only reached Brussels on June 18, ten days after the first scare. Then Coke acted hard. It ran ads with his photo and the words \"My apologies to the consumers of Belgium; I should have spoken with you earlier\". It sent 5,000 delivery people to hand a free 1.5 litre bottle to 4.37 million households, opened a hotline and moved fifty officials to Brussels."
   ],
@@ -2396,14 +2643,27 @@ window.CASES.push({
     "what": "Coke's shares in 1998 were France 59 percent, Spain 58, Germany 55, Italy 45 and Great Britain 35. The bigger your share, the more regulators look. Pepsi used the rules as its weapon and kept its public posture quiet."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "While Coke was in trouble, Pepsi stayed quiet in public and took its complaint about Coke's discounts to EU regulators.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: A minus for the restraint, B for the complaint. Restraint protected the category. The complaint reached the rule-maker. Hartley warns that big firms should \"tone down inclinations toward arrogance\" abroad."
   },
   "fix": {
@@ -2414,7 +2674,7 @@ window.CASES.push({
   },
   "lenses": "Porter: regulators are an outside force on rivalry. Playing to Win: Pepsi chose where to fight, in the rules and not on the shelf.",
   "sayItOut": "\"When a rival stumbles in a category we share, I do not gloat. If their fall shrinks the whole market, I lose too.\"",
-  "atWork": "In AI for health, one company's failure damages trust for all. When a competitor slips, do not gloat in public. Prepare for the day your own share draws audits: keep your data handling, consent and logs clean now.",
+  "atWork": "In AI for tax, one firm's public mistake can make every buyer nervous about AI tax tools. When a rival slips, do not gloat. Prepare for the day your own share draws audits: keep your sources, model logs and review records clean now. Try this: pick one AI answer. Check that you could show an auditor where it came from.",
   "happened": [
     "Pepsi did nothing. It did not gloat or raise advertising. A Pepsi bottler in Eastern Europe said people were buying water and juice instead of soda, so \"we don't wish this stuff on anyone\". In July 1999 European Union officials raided Coke and its bottlers in Germany, Austria, Denmark and Britain, on suspicion that Coke used a dominant position to shut out competitors. The investigation grew out of a Pepsi complaint. Italian regulators found that Coke and its bottlers abused a dominant position through discounts, bonuses and exclusive deals. They also saw evidence of a plan to remove Pepsi fountain equipment. Coke called the claim baseless. In October 2004 the case ended with Coke dropping its controversial incentive discounts and agreeing to share display space with rivals."
   ],
@@ -2522,14 +2782,27 @@ window.CASES.push({
     "what": "A local brand people already love is a door into the market. The global brand can follow."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Coke bought Parle's drink brands in India, including Thums Up, and pushed Coke first.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: A minus, after a bad start. Coke wasted years pushing against what customers wanted. One caution from the same filing: HCCB's own revenue fell 9.4 percent to ₹11,549 crore in FY26. A strong brand does not guarantee a strong year."
   },
   "fix": {
@@ -2540,7 +2813,7 @@ window.CASES.push({
   },
   "lenses": "Porter: Coke bought a rival, which reduced rivalry, and the cost was low relative to the plants and shelves it gained. Blue Ocean: low-price packs created a bigger group of buyers.",
   "sayItOut": "\"Coke bought a local hero, tried to bury it, and learned the customer had already chosen.\"",
-  "atWork": "If you inherit a tool or workflow your clients already love, ask why before you retire it. It links back to case 5: people defend what feels like theirs.",
+  "atWork": "If customers love a tool, ask why before you replace it. Many tax teams love their spreadsheets and the state portals. These are your real rivals, and they win because they feel like the team's own. Try this: ask three finance people why they still use a spreadsheet for tax. Write what it gives them that Avalara does not.",
   "happened": [
     "Coke bought Thums Up, Limca, Gold Spot, Citra and Maaza from Parle. The price is reported at about $60 million. At first Coke cut advertising and production for Thums Up to push Coke. Customers stayed loyal to Thums Up, and Coke later gave it back its own identity and treated it as a flagship. In the filing for the HCCB IPO in November 2026, Thums Up is the largest brand by sales value across the 10 states HCCB serves, ahead of Coca-Cola. Thums Up and Sprite each had sales above ₹10,000 crore in the 12 months to June 2026. Reliance bought the old Campa brand in 2022 and relaunched it in 2023 with a ₹10 bottle. The HBS case adds that small returnable glass bottles let Coke reach poor rural buyers at a very low price while raising revenue per ounce."
   ],
@@ -2656,14 +2929,27 @@ window.CASES.push({
     "what": "Coke changed the label, not the logo or the formula. Naming a bottle for a friend turned buying into giving."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Coke kept the drink and the logo and put popular first names on its bottles.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: A. Cheap to try, easy to understand and made for sharing."
   },
   "fix": {
@@ -2674,7 +2960,7 @@ window.CASES.push({
   },
   "lenses": "Customer: the job is \"give a small, personal moment\". The student paper says the campaign works because it makes customers \"feel included rather than targeted\".",
   "sayItOut": "\"Coke did not change the drink or the logo. It changed the label, and people bought bottles for their friends.\"",
-  "atWork": "Keep the back-end steady and personalise the front. In your portal, that could be showing a buyer their last order, their usual delivery site and their own name. The system stays the same. The experience feels made for them.",
+  "atWork": "Keep the tax engine steady and personalise the front. A small online seller and a large ERP team need the same rate engine but a different first screen. Try this: pick two customer types. Write the first thing each one should see when they log in.",
   "happened": [
     "Coke put popular first names on its bottles. The campaign started in Australia in 2011. In the U.S. in 2014 it used 250 names for teens and millennials. Reported U.S. volume rose 0.4 percent over 12 weeks through August 2014, the first rise in 11 years, while Pepsi's and Dr Pepper Snapple's fell. The campaign spread to about 80 countries. Compare Pepsi. Its logo changed more than ten times and Pepsi often pairs packaging with celebrities. In 2008 it began a rebrand that could cost over $1 billion. The student paper credits Coke's script logo, red color, contour bottle and Santa Claus image for steady recognition."
   ],
@@ -2792,14 +3078,27 @@ window.CASES.push({
     "what": "A brand can stand for something. It cannot buy the right to speak for a movement."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "Pepsi released its 2017 ad as planned. The ad used social justice movements to sell soda.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: D for the idea, A for the speed of the withdrawal. Pepsi pulled it fast, which limited the damage."
   },
   "fix": {
@@ -2809,7 +3108,7 @@ window.CASES.push({
     ]
   },
   "sayItOut": "\"The ad looked great in the room. Nobody in the room was the person it was about.\"",
-  "atWork": "If your behavioral health product uses emotional content, put a review gate in front of it. Include someone with lived experience of the topic. Try this: before your next campaign or message template goes live, show it to two people it describes.",
+  "atWork": "Put a review gate in front of AI answers that customers will act on, such as \"this sale is not taxable\". Put a tax expert in the gate. Try this: take ten AI answers that say something is exempt or not taxable. Have a tax professional check each one. Count how many they would change.",
   "happened": [
     "The ad sparked global backlash for trivialising social justice movements. Pepsi apologised and pulled the campaign within 24 hours. The student paper adds that Coke has also faced boycotts over its political stances, which shows the risk of entering contested issues."
   ],
@@ -2905,19 +3204,32 @@ window.CASES.push({
     "what": "Look back. Too many products (case 14), who owns the bottlers (case 9), health (case 16), a rumor that hurts trust (case 19) and the price people pay (case 11) are all back in 2025 and 2026."
   },
   "grade": {
-    "question": "Grade the move.",
+    "move": "PepsiCo agreed with the investor Elliott to cut about 20 percent of its U.S. products and lower prices on core brands.",
+    "question": "How good was this move? Pick a letter, then say why in two lines.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D"
+      {
+        "id": "A",
+        "label": "A. Great move. It worked, and the edge should last."
+      },
+      {
+        "id": "B",
+        "label": "B. Good move, with a catch. It worked, but it is easy to copy or it has a cost."
+      },
+      {
+        "id": "C",
+        "label": "C. Mixed. It helped for a while, then caused trouble."
+      },
+      {
+        "id": "D",
+        "label": "D. Weak move. It failed or did damage."
+      }
     ],
-    "why": "Say why in two lines.",
+    "why": "Say why in two lines. Did it work? Will the edge last?",
     "oneView": "My grade: B for Pepsi's reset, too early to say. The cuts and price moves answer the right problems. The proof will be in volume."
   },
   "lenses": "Playing to Win: Coke is winning where the population and incomes are growing. Pepsi is repairing home. Porter: a trusted brand is exposed to rumor risk.",
   "sayItOut": "\"Same fight, new year. Pepsi is trimming products and cutting prices. Coke is growing abroad, with trouble at home.\"",
-  "atWork": "When a strategy comes back around, ask what changed and what did not. That is what an executive does in a review: not \"what is new\", but \"what is the old problem wearing\".",
+  "atWork": "When a strategy comes back around, ask what changed and what did not. In US tax the old problem stays the same: thousands of rules that change often. What changes is who tries to solve it: new AI startups, payment platforms and ERPs. Try this: write one line on what has not changed in US tax. Write another on what the old problem is wearing today.",
   "fix": {
     "question": "How would you make this move better? Write your first step.",
     "oneAnswer": [
