@@ -11,6 +11,7 @@ header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 16px;padd
 body::before{content:"";position:fixed;top:0;bottom:0;left:max(32px,calc(50% - 348px));width:2px;background:var(--margin);opacity:.6}
 a{color:var(--ink)}
 nav{display:flex;gap:20px}
+nav a{white-space:nowrap}
 .brand{font-weight:700;text-decoration:none}
 h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);line-height:1.1;margin:0 0 16px}
 h1{font-size:clamp(38px,9vw,64px);font-weight:800;letter-spacing:-.02em}
@@ -45,3 +46,16 @@ main:focus{outline:none}
 @keyframes in{from{opacity:0;transform:translateY(6px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 @media (max-width:600px){header,main{padding-left:44px}body::before{left:24px}}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.chip{font:inherit;font-size:16px;line-height:1;color:var(--ink);background:#fff;border:2px solid var(--rule);border-radius:999px;padding:8px 14px;cursor:pointer}
+.chip[aria-pressed="true"]{border-color:var(--ink);background:var(--mark)}
+.series{margin-top:64px}
+.part{color:var(--soft);font-size:18px;font-weight:700;margin-top:40px;margin-bottom:0}
+.btn.small{display:inline-block;font-size:16px;padding:10px 18px;margin:0;text-decoration:none}
+a.btn{display:inline-block;text-decoration:none}
+.table-wrap{overflow-x:auto;margin:0 0 16px;border:2px solid var(--rule);border-radius:10px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:24px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{color:var(--ink);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}

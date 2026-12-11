@@ -25,32 +25,101 @@
   }
   function paras(list) { return list.map(function (t) { return el("p", {}, t); }); }
   function items(tag, list) { return el(tag, {}, list.map(function (t) { return el("li", {}, t); })); }
+  function tableEl(rows, headers) {
+    var head = headers || rows[0], body = headers ? rows : rows.slice(1);
+    var caseCol = head.indexOf("Case");
+    var tr = body.map(function (r) {
+      return el("tr", {}, r.map(function (cell, i) {
+        if (i === caseCol) {
+          var links = String(cell).split(/,\s*/).map(function (n, k) {
+            var a = el("a", { href: "#/case/cola-" + n }, n);
+            return k ? [document.createTextNode(", "), a] : [a];
+          });
+          return el("td", {}, [].concat.apply([], links));
+        }
+        return el("td", {}, String(cell));
+      }));
+    });
+    return el("div", { class: "table-wrap", tabindex: "0", role: "region", "aria-label": "Table" }, el("table", {}, [
+      el("thead", {}, el("tr", {}, head.map(function (h) { return el("th", { scope: "col" }, h); }))),
+      el("tbody", {}, tr)
+    ]));
+  }
+  function blocks(list) {
+    return list.map(function (t) { return typeof t === "string" ? el("p", {}, t) : tableEl(t.table); });
+  }
   function show(nodes) { app.replaceChildren.apply(app, nodes); }
 
+  var filter = "All";
+  var TAGS = ["All", "Market", "Money", "Customer", "Go-to-market", "Business"];
+
+  function caseRow(c) {
+    var done = answers(c.id).done;
+    return el("a", { class: "case-row", href: "#/case/" + c.id }, [
+      el("h2", {}, (c.number ? c.number + ". " : "") + c.title),
+      el("p", {}, c.summary),
+      el("p", { class: "meta" }, c.company + ". " + c.tags.join(" and ") + ", " + c.minutes + " minutes." + (done ? " Done." : ""))
+    ]);
+  }
+
   function library() {
-    var rows = window.CASES.map(function (c) {
-      var done = answers(c.id).done;
-      return el("a", { class: "case-row", href: "#/case/" + c.id }, [
-        el("h2", {}, c.title),
-        el("p", {}, c.summary),
-        el("p", { class: "meta" }, c.company + ". " + c.tags.join(" and ") + ", " + c.minutes + " minutes." + (done ? " Done." : ""))
-      ]);
+    var all = window.CASES;
+    var doneCount = all.filter(function (c) { return answers(c.id).done; }).length;
+    var chips = TAGS.map(function (t) {
+      var b = el("button", { class: "chip", type: "button", "aria-pressed": String(filter === t) }, t);
+      b.addEventListener("click", function () { filter = t; library(); });
+      return b;
     });
-    show([el("h1", {}, "Decide first. Then see what happened.")].concat(rows, [
-      el("h3", {}, "Coming next, one at a time"),
-      el("ul", { class: "next" }, ["Reading the market: five forces", "Red ocean and blue ocean", "Money: how a free product earns"].map(function (t) { return el("li", {}, t); }))
+    var shown = all.filter(function (c) { return filter === "All" || c.tags.indexOf(filter) > -1; });
+    var out = [
+      el("h1", {}, "Decide first. Then see what happened."),
+      el("p", { class: "meta" }, doneCount + " of " + all.length + " cases done. Answers stay in this browser."),
+      el("div", { class: "chips", role: "group", "aria-label": "Filter by tag" }, chips)
+    ];
+    var lastSeries = null, lastPart = null;
+    shown.forEach(function (c) {
+      if (c.series !== lastSeries && c.series) {
+        out.push(el("h2", { class: "series" }, "Cola Wars: Coke vs Pepsi"));
+        out.push(el("p", {}, "24 cases on one hundred years of the same fight. Start with the map, or jump to any case."));
+        out.push(el("p", {}, el("a", { class: "btn ghost small", href: "#/cola-wars" }, "Open the Cola Wars map")));
+      }
+      if (c.part && c.part !== lastPart) out.push(el("h3", { class: "part" }, c.part));
+      lastSeries = c.series; lastPart = c.part;
+      out.push(caseRow(c));
+    });
+    if (!shown.length) out.push(el("p", {}, "No cases with this tag yet."));
+    show(out);
+  }
+
+  function colaPage() {
+    var C = window.COLA;
+    show([
+      el("h1", {}, "Cola Wars: Coke vs Pepsi"),
+      el("p", {}, "Coke and Pepsi fought for a hundred years over one drink, and each fight teaches one strategy idea. Here it is as 24 short cases. Each one stops at a decision. Make your call first, then see what happened."),
+      el("h3", {}, "The one picture to hold in your head"),
+      el("p", {}, "Coke and Pepsi do not mostly fill bottles. They make the syrup base (the concentrate), build the brand, and sell the base to bottlers. The bottler adds water and sweetener, fills the can, and drives it to the store."),
+      tableEl(C.concentrate, ["Who", "Job", "Net sales per case", "Operating income per case", "Operating margin"]),
+      el("p", { class: "meta" }, "Source: HBS case, Exhibit 4, typical U.S. figures for 2009. The brand owner keeps four times the margin on far less money tied up. That one table explains cases 7 to 10."),
+      el("h3", {}, "The war in ten dates"),
+      tableEl(C.dates, ["Year", "What happened", "Case"]),
+      el("h3", {}, "Twelve numbers to remember"),
+      tableEl(C.numbers, ["Number", "What it means", "Case"]),
+      el("h3", {}, "Read the sources with care")
+    ].concat(C.care.map(function (t) { return el("p", {}, t); }), [
+      el("a", { class: "btn", href: "#/case/cola-1" }, "Start with case 1"),
+      el("a", { class: "btn ghost", href: "#/" }, "All cases")
     ]));
   }
 
   function frameworkBlock(f) {
-    return [
-      el("h2", {}, f.name),
-      el("p", { class: "meta" }, f.source),
-      el("h3", {}, "What it is"), el("p", {}, f.what),
-      el("h3", {}, "Why it matters"), el("p", {}, f.why),
-      el("h3", {}, "How to use it"), items("ol", f.how),
-      el("h3", {}, "Where it can fool you"), items("ul", f.blindSpots)
-    ];
+    var out = [el("h2", {}, f.name)];
+    if (f.source) out.push(el("p", { class: "meta" }, f.source));
+    out.push(el("h3", {}, "What it is"), el("p", {}, f.what));
+    if (f.why) out.push(el("h3", {}, "Why it matters"), el("p", {}, f.why));
+    if (f.extra) out = out.concat(blocks(f.extra));
+    if (f.how) out.push(el("h3", {}, "How to use it"), items("ol", f.how));
+    if (f.blindSpots) out.push(el("h3", {}, "Where it can fool you"), items("ul", f.blindSpots));
+    return out;
   }
 
   function frameworks() {
@@ -102,7 +171,7 @@
 
     if (step === 0) {
       add(paras(c.story));
-      add(el("p", {}, el("span", { class: "mark" }, c.trap)));
+      if (c.trap) add(el("p", {}, el("span", { class: "mark" }, c.trap)));
     } else if (step === 1) {
       add(el("p", {}, c.decision.question));
       add(picker("choice", c.decision.options));
@@ -118,10 +187,11 @@
         el("p", {}, mine.money.watch),
         el("p", {}, mine.money.ask)
       ]));
-      add(paras(c.happened));
+      add(blocks(c.happened));
     } else if (step === 3) {
       add(frameworkBlock(c.framework));
-      add(el("div", { class: "note" }, [el("p", {}, c.framework.inThisCase)]));
+      if (c.framework.inThisCase) add(el("div", { class: "note" }, [el("p", {}, c.framework.inThisCase)]));
+      if (c.lenses) add(el("div", { class: "note" }, [el("h3", {}, "Look at it through these lenses"), el("p", {}, c.lenses)]));
     } else if (step === 4) {
       add(el("p", {}, c.grade.question));
       var r1;
@@ -163,6 +233,7 @@
       });
       ready = function () { return Object.keys(a.quiz).length === c.quiz.length; };
     } else {
+      if (c.sayItOut) add(el("div", { class: "note" }, [el("h3", {}, "Say it out loud"), el("p", {}, c.sayItOut)]));
       add(text("takeaway", "Your one takeaway, in your own words"));
       add(el("h3", {}, "Try it at work"));
       add(el("p", {}, c.atWork));
@@ -180,7 +251,8 @@
       } } }, "Copy my answers"));
       add(status);
       add(el("h3", {}, "Sources"));
-      add(el("ul", {}, c.sources.map(function (s) { return el("li", {}, el("a", { href: s.url, target: "_blank", rel: "noopener" }, s.label)); })));
+      if (c.sourceNote) add(el("p", {}, c.sourceNote));
+      add(el("ul", {}, (c.sources || []).map(function (s) { return el("li", {}, el("a", { href: s.url, target: "_blank", rel: "noopener" }, s.label)); })));
       ready = function () { return has("takeaway"); };
     }
 
@@ -222,20 +294,26 @@
       return el("a", { class: "case-row", href: "#/quiz/" + set.id }, [
         el("h2", {}, set.title),
         el("p", {}, set.about),
-        el("p", { class: "meta" }, set.questions.length + " questions." + (best != null ? " Best score: " + best + " of " + set.questions.length + "." : ""))
+        el("p", { class: "meta" }, set.questions.length + " questions" + (set.round ? ", " + set.round + " per round." : ".") + (best != null ? " Best score: " + best + " of " + (set.round || set.questions.length) + "." : ""))
       ]);
     });
     show([el("h1", {}, "Quizzes")].concat(rows));
   }
 
+  function shuffled(list) {
+    var a = list.slice();
+    for (var k = a.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)); var t = a[k]; a[k] = a[j]; a[j] = t; }
+    return a;
+  }
   function quiz(set) {
+    var list = set.round ? shuffled(set.questions).slice(0, set.round) : set.questions;
     var i = 0, score = 0, missed = [];
     function ask() {
-      var q = set.questions[i];
+      var q = list[i];
       var feedback = el("div", { "aria-live": "polite" });
-      var next = el("button", { class: "btn", type: "button" }, i === set.questions.length - 1 ? "See my score" : "Next question");
+      var next = el("button", { class: "btn", type: "button" }, i === list.length - 1 ? "See my score" : "Next question");
       next.disabled = true;
-      next.addEventListener("click", function () { i += 1; if (i < set.questions.length) ask(); else result(); window.scrollTo(0, 0); app.focus({ preventScroll: true }); });
+      next.addEventListener("click", function () { i += 1; if (i < list.length) ask(); else result(); window.scrollTo(0, 0); app.focus({ preventScroll: true }); });
       var buttons = q.options.map(function (label, j) {
         var b = el("button", { class: "choice", type: "button" }, label);
         b.addEventListener("click", function () {
@@ -246,14 +324,14 @@
             if (k === q.answer) { x.classList.add("correct"); x.textContent = q.options[k] + " (right answer)"; }
             else if (k === j) { x.classList.add("wrong"); x.textContent = q.options[k] + " (your pick)"; }
           });
-          feedback.replaceChildren(el("div", { class: "note" }, [el("p", {}, [el("strong", {}, right ? "Spot on. " : "Not quite. "), q.why])]));
+          feedback.replaceChildren(el("div", { class: "note" }, [el("p", {}, [el("strong", {}, right ? "Spot on. " : "Not quite. "), q.why])].concat(q.from ? [el("p", { class: "meta" }, q.from)] : [])));
           next.disabled = false;
         });
         return b;
       });
       show([
-        el("div", { class: "progress", "aria-hidden": "true" }, set.questions.map(function (_, k) { return el("i", { class: k <= i ? "on" : "" }); })),
-        el("p", { class: "meta" }, set.title + ", question " + (i + 1) + " of " + set.questions.length),
+        el("div", { class: "progress", "aria-hidden": "true" }, list.map(function (_, k) { return el("i", { class: k <= i ? "on" : "" }); })),
+        el("p", { class: "meta" }, set.title + ", question " + (i + 1) + " of " + list.length),
         el("h2", {}, q.q)
       ].concat(buttons, [feedback, next]));
     }
@@ -264,8 +342,8 @@
       var review = missed.length ? [el("h3", {}, "Go over these")].concat(missed.map(function (q) {
         return el("div", { class: "note" }, [el("p", {}, q.q), el("p", {}, [el("strong", {}, q.options[q.answer] + ". "), q.why])]);
       })) : [];
-      show([el("h1", {}, score + " of " + set.questions.length), el("p", {}, set.title)].concat(review, [
-        el("button", { class: "btn", type: "button", on: { click: function () { i = 0; score = 0; missed = []; ask(); } } }, "Try again"),
+      show([el("h1", {}, score + " of " + list.length), el("p", {}, set.title)].concat(review, [
+        el("button", { class: "btn", type: "button", on: { click: function () { list = set.round ? shuffled(set.questions).slice(0, set.round) : set.questions; i = 0; score = 0; missed = []; ask(); } } }, "Try again"),
         el("button", { class: "btn ghost", type: "button", on: { click: function () { location.hash = "#/quizzes"; } } }, "All quizzes")
       ]));
     }
@@ -288,6 +366,7 @@
       if (set) quiz(set); else quizzes();
     } else if (parts[0] === "quizzes") quizzes();
     else if (parts[0] === "frameworks") frameworks();
+    else if (parts[0] === "cola-wars") colaPage();
     else library();
     window.scrollTo(0, 0);
     app.focus({ preventScroll: true });

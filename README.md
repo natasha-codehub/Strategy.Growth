@@ -51,6 +51,14 @@ How to write a question:
 
 After each new case, add one or two questions to the matching set.
 
+## Cola Wars: Coke vs Pepsi
+
+24 cases on the Coke and Pepsi fight, in `cases/colawars.js`. Each one stops at a decision, then follows the same eight steps as the Jio case. Open `#/cola-wars` for the map: who makes the money, ten dates and twelve numbers.
+
+There are also 85 new quiz questions in `cola-quizzes.js`, in the same four sets. Each round gives ten shuffled questions.
+
+The full text, with sources and notes on how far to trust each one, is in `docs/cola-wars-case-bank.md`.
+
 ## Run it
 
 Plain HTML, CSS and JavaScript. No build step. Open `index.html` in a browser.
