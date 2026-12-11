@@ -20,8 +20,8 @@ window.CASES.push({
   decision: {
     question: "What do you do?",
     options: [
-      { id: "match", label: "Match Jio's prices", after: "You keep more customers, but your profit falls. This only works if you can pay for it for years." },
-      { id: "hold", label: "Hold your price and sell better service", after: "Some customers will stay for quality. My view: against free, service alone rarely holds the mass market.",
+      { id: "match", case: "Customers hear free and you answer with the same price, so nobody has a reason to leave. You keep your base while Jio is still unproven.", believe: "This works if you can pay for the lower price for years, and Jio's money runs out before yours.", label: "Match Jio's prices", after: "You keep more customers, but your profit falls. This only works if you can pay for it for years." },
+      { id: "hold", case: "You keep your high-paying customers, who care about calls that connect. Better service gives them a reason to stay without a price war.", believe: "You are betting that enough of them value a network that works over a price that is free.", label: "Hold your price and sell better service", after: "Some customers will stay for quality. My view: against free, service alone rarely holds the mass market.",
         money: {
           title: "The money check (made-up numbers)",
           lines: [
@@ -33,7 +33,7 @@ window.CASES.push({
           watch: "Watch the second SIM. A customer can stay with you and still move their spending to Jio.",
           ask: "So who stays, and who are you ready to lose?"
         } },
-      { id: "merge", label: "Merge with another operator", after: "You gain size and cut costs. You give up control, and customers can leave while you are busy merging." }
+      { id: "merge", case: "Two operators together are bigger and cheaper to run. A bigger network can face a new rival with more muscle.", believe: "This works if the merger closes fast and customers stay put while the two networks are joined.", label: "Merge with another operator", after: "You gain size and cut costs. You give up control, and customers can leave while you are busy merging." }
     ],
     giveUp: "What do you give up with this choice?"
   },

@@ -151,7 +151,7 @@
           buttons.forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
           b.setAttribute("aria-pressed", "true");
           keep();
-          if (onPick) onPick();
+          if (onPick) onPick(o, b);
         });
         return b;
       });
@@ -174,7 +174,15 @@
       if (c.trap) add(el("p", {}, el("span", { class: "mark" }, c.trap)));
     } else if (step === 1) {
       add(el("p", {}, c.decision.question));
-      add(picker("choice", c.decision.options));
+      var arg = el("div", { class: "argument", "aria-live": "polite" });
+      var optButtons = picker("choice", c.decision.options, function (o, b) { showArgument(o, b); });
+      function showArgument(o, b) {
+        if (!o.case) { arg.remove(); return; }
+        arg.replaceChildren(el("p", {}, o.case), el("p", {}, o.believe));
+        b.after(arg);
+      }
+      add(optButtons);
+      c.decision.options.forEach(function (o, i) { if (a.choice === o.id) showArgument(o, optButtons[i]); });
       add(text("giveUp", c.decision.giveUp));
       ready = function () { return has("choice") && has("giveUp"); };
     } else if (step === 2) {

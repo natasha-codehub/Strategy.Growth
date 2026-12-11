@@ -57,6 +57,8 @@ After each new case, add one or two questions to the matching set.
 
 There are also 85 new quiz questions in `cola-quizzes.js`, in the same four sets. Each round gives ten shuffled questions.
 
+Every option in a case has two short lines, `case` and `believe`. The app shows them in a yellow box when you tap the option, with no labels. How to write them is in the learning plan in the Strategy Growth project, under "Writing the options".
+
 The full text, with sources and notes on how far to trust each one, is in `docs/cola-wars-case-bank.md`.
 
 ## Run it

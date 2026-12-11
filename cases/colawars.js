@@ -53,17 +53,23 @@ window.CASES.push({
       {
         "id": "same",
         "label": "Sell the same 6.5 oz bottle at a lower price",
-        "after": "Cheaper, but you lose money on every bottle, and Coke can match you."
+        "after": "Cheaper, but you lose money on every bottle, and Coke can match you.",
+        "case": "Customers see the same bottle for less, and they understand it in a second. There is nothing new to explain.",
+        "believe": "This works if Coke does not cut its price too, and Pepsi can live on thinner profit."
       },
       {
         "id": "big",
         "label": "Sell a bigger 12 oz bottle for the same nickel",
-        "after": "This is what Pepsi did. Its radio jingle said you get twice as much for a nickel, and business picked up."
+        "after": "This is what Pepsi did. Its radio jingle said you get twice as much for a nickel, and business picked up.",
+        "case": "We stop fighting on Coke's name and change what a nickel buys. Twice the drink for the same price is easy to see and easy to say.",
+        "believe": "You are betting that the bigger bottle costs less to fill than the new sales it brings."
       },
       {
         "id": "cheap",
         "label": "Make a cheaper drink to protect your margin",
-        "after": "My view: the customer sees a weaker drink next to a trusted brand."
+        "after": "My view: the customer sees a weaker drink next to a trusted brand.",
+        "case": "The shelf price stays a nickel, and every bottle we sell still makes money. We stay alive while we build the brand.",
+        "believe": "You are betting that customers will not notice, or will not mind, a lighter drink."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -162,17 +168,23 @@ window.CASES.push({
       {
         "id": "own",
         "label": "Build your own bottling plants across the country",
-        "after": "You keep control, but it needs huge cash and years. Growth is slow."
+        "after": "You keep control, but it needs huge cash and years. Growth is slow.",
+        "case": "You control every bottle, every plant and the quality. The brand stays exactly as you made it.",
+        "believe": "This works if you can raise the cash for plants across the country and wait years for them to pay back."
       },
       {
         "id": "franchise",
         "label": "Give bottling rights to local owners for a dollar",
-        "after": "This is what Candler did. By 1910 Coke had 370 franchisees, and the brand spread fast on other people's money."
+        "after": "This is what Candler did. By 1910 Coke had 370 franchisees, and the brand spread fast on other people's money.",
+        "case": "Local owners put up the money, the trucks and the sweat. Coke sells the syrup and grows without building a thing.",
+        "believe": "You are betting that independent owners will guard the quality and the brand as if it were their own."
       },
       {
         "id": "fountain",
         "label": "Stay with fountains only",
-        "after": "Safe and simple, but a drink sold only at fountains cannot be taken home."
+        "after": "Safe and simple, but a drink sold only at fountains cannot be taken home.",
+        "case": "Fountains are where people already drink Coke, and you control every glass. It is simple, and it is working.",
+        "believe": "You are betting that people will keep coming to the fountain and will not need to take the drink home."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -282,17 +294,23 @@ window.CASES.push({
       {
         "id": "trad",
         "label": "Compete on tradition and family, like Coke",
-        "after": "My view: you would be a second-best copy of the brand that owns that ground."
+        "after": "My view: you would be a second-best copy of the brand that owns that ground.",
+        "case": "Tradition and family are the safest ground in the drink. Most buyers are there, so you aim at the biggest crowd.",
+        "believe": "You are betting that a family drink can win people who already see Coke as the original."
       },
       {
         "id": "young",
         "label": "Serve the young and the young at heart",
-        "after": "This is what Pepsi did. It tied itself to youth and energy, the biggest group of soda buyers, and narrowed Coke's lead to about 2 to 1."
+        "after": "This is what Pepsi did. It tied itself to youth and energy, the biggest group of soda buyers, and narrowed Coke's lead to about 2 to 1.",
+        "case": "Young people choose a drink for who they are, and they have not made up their minds yet. Own them early and you own the next thirty years.",
+        "believe": "This works if young buyers keep growing in number and keep caring what their drink says about them."
       },
       {
         "id": "price",
         "label": "Cut the price again",
-        "after": "Easy to copy, and it teaches buyers to wait for deals."
+        "after": "Easy to copy, and it teaches buyers to wait for deals.",
+        "case": "Everyone understands a lower price. It shows up on the shelf the same day.",
+        "believe": "This works if Coke does not follow, and Pepsi can afford smaller profit for a long time."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -391,17 +409,23 @@ window.CASES.push({
       {
         "id": "ads",
         "label": "Outspend Coke on ads",
-        "after": "Coke already outspends you by $100 million. You would lose that race."
+        "after": "Coke already outspends you by $100 million. You would lose that race.",
+        "case": "Advertising builds the brand in every home. A louder Pepsi becomes a more familiar Pepsi.",
+        "believe": "You are betting that Pepsi can find enough money to be heard over Coke."
       },
       {
         "id": "blind",
         "label": "Run a blind taste test in public",
-        "after": "This is what Pepsi did. Many people picked Pepsi, and Dallas sales shot up."
+        "after": "This is what Pepsi did. Many people picked Pepsi, and Dallas sales shot up.",
+        "case": "People trust their own tongue more than any ad. If they pick Pepsi with the label hidden, you win the argument without saying a word.",
+        "believe": "This works if Pepsi really does win the sip, and people care more about taste than about the name."
       },
       {
         "id": "vend",
         "label": "Buy more vending machines",
-        "after": "Coke has twice as many, and machines take years to place. It is slow."
+        "after": "Coke has twice as many, and machines take years to place. It is slow.",
+        "case": "A drink within reach is a drink you buy. More machines put Pepsi in front of people at the moment they are thirsty.",
+        "believe": "You are betting that you can place machines faster than Coke can, and that people pick whatever is closest."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -514,17 +538,23 @@ window.CASES.push({
       {
         "id": "replace",
         "label": "Replace the old Coke with the new formula",
-        "after": "This is what Goizueta did. Calls reached 5,000 a day, and three months later the old taste came back as Coca-Cola Classic."
+        "after": "This is what Goizueta did. Calls reached 5,000 a day, and three months later the old taste came back as Coca-Cola Classic.",
+        "case": "The new taste beat Pepsi and the old Coke in the test. One Coke, one story, and the whole company behind a better drink.",
+        "believe": "You are betting that the test shows what people will do every day, and that they will accept the change."
       },
       {
         "id": "both",
         "label": "Launch the new one and keep the old one on shelves",
-        "after": "This is close to where Coke ended up after July 1985. Classic outsold New Coke by more than 2 to 1."
+        "after": "This is close to where Coke ended up after July 1985. Classic outsold New Coke by more than 2 to 1.",
+        "case": "Customers who want the new taste can have it, and the old one stays for those who love it. Nobody is told to give anything up.",
+        "believe": "This works if two Cokes do not confuse people or eat each other's sales."
       },
       {
         "id": "none",
         "label": "Keep the old Coke and change nothing",
-        "after": "You avoid a backlash, but you do not answer ten years of lost share."
+        "after": "You avoid a backlash, but you do not answer ten years of lost share.",
+        "case": "The old Coke is the most trusted name in the drink. Leaving it alone protects what took a hundred years to build.",
+        "believe": "You are betting that Pepsi's lead is a marketing problem, not a taste problem."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -634,17 +664,23 @@ window.CASES.push({
       {
         "id": "name",
         "label": "Put the Coke name on the new diet drink",
-        "after": "This is what Coke did. Diet Coke became the most successful consumer launch of the 1980s."
+        "after": "This is what Coke did. Diet Coke became the most successful consumer launch of the 1980s.",
+        "case": "The Coke name is the strongest in the world. Put it on a diet drink and people trust it before the first sip.",
+        "believe": "You are betting that the name can stretch to a new drink without making the original look smaller."
       },
       {
         "id": "tab",
         "label": "Keep Tab as the only diet cola",
-        "after": "You protect the name, but your diet drink gets no help from the best known brand in the world."
+        "after": "You protect the name, but your diet drink gets no help from the best known brand in the world.",
+        "case": "Tab keeps the Coke name safe and pure. Diet drinkers already know it, and nothing is put at risk.",
+        "believe": "This works if Tab can keep growing without help from the Coke name."
       },
       {
         "id": "new",
         "label": "Launch a new diet brand with a new name",
-        "after": "Safer for the lawyers, but it starts from zero."
+        "after": "Safer for the lawyers, but it starts from zero.",
+        "case": "A new name gives the diet drink a clean start, and the Coke brand never gets tied to dieting.",
+        "believe": "You are betting that you can build a new brand quickly, with enough ad money to make it known."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -744,17 +780,23 @@ window.CASES.push({
       {
         "id": "conc",
         "label": "The syrup and brand business",
-        "after": "By the HBS numbers this keeps $0.30 a case, a 32 percent margin, with little machinery."
+        "after": "By the HBS numbers this keeps $0.30 a case, a 32 percent margin, with little machinery.",
+        "case": "You sell the syrup and own the brand. The money per case is high and you carry little equipment.",
+        "believe": "You are betting that bottlers will keep doing the hard work of filling and delivering, and that you can stay on good terms with them."
       },
       {
         "id": "bottler",
         "label": "The bottler",
-        "after": "It keeps $0.36 a case, an 8 percent margin, and carries plants, trucks and delivery cost."
+        "after": "It keeps $0.36 a case, an 8 percent margin, and carries plants, trucks and delivery cost.",
+        "case": "You are the one in the store with the drink in your hand. Nobody reaches the customer without you.",
+        "believe": "This works if you can run plants and trucks well enough that the volume pays for the work."
       },
       {
         "id": "both",
         "label": "Both halves",
-        "after": "You keep all the profit but carry all the plants and trucks. Investors dislike that, as case 8 shows."
+        "after": "You keep all the profit but carry all the plants and trucks. Investors dislike that, as case 8 shows.",
+        "case": "You keep every dollar from syrup to shelf, and nobody can squeeze you in the middle.",
+        "believe": "You are betting that investors will reward owning everything, and that you can pay for all the plants and trucks."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -868,17 +910,23 @@ window.CASES.push({
       {
         "id": "keep",
         "label": "Keep buying and running the bottlers yourself",
-        "after": "Control stays with you, but long-term debt climbs and trucks sit on a brand company's books."
+        "after": "Control stays with you, but long-term debt climbs and trucks sit on a brand company's books.",
+        "case": "Owning your big bottlers means one team, one plan and full control of the shelf.",
+        "believe": "This works if you can keep funding bottlers with debt, and investors stay patient."
       },
       {
         "id": "cce",
         "label": "Sell 51 percent to the public as a new company, keep the rest",
-        "after": "This is what Coke did in 1986 with Coca-Cola Enterprises. Holding a minority stake kept the bottler's accounts separate from Coke's."
+        "after": "This is what Coke did in 1986 with Coca-Cola Enterprises. Holding a minority stake kept the bottler's accounts separate from Coke's.",
+        "case": "Selling most of it to the public raises cash and cleans up the books, while you keep a big say in how it is run.",
+        "believe": "You are betting that a bottler with its own investors will still run the way Coke wants."
       },
       {
         "id": "indie",
         "label": "Sell all bottlers back to small independents",
-        "after": "Debt falls, but you lose control of the people who put your drink on the shelf."
+        "after": "Debt falls, but you lose control of the people who put your drink on the shelf.",
+        "case": "Small independent owners know their towns. The debt goes away, and Coke goes back to selling syrup and brand.",
+        "believe": "This works if independents will keep putting Coke first without being told."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -983,17 +1031,23 @@ window.CASES.push({
       {
         "id": "buy",
         "label": "Buy your big bottlers back",
-        "after": "This is what both did. Pepsi paid $7.8 billion for PBG and PepsiAmericas, and Coke bought CCE's North American operations in February 2010."
+        "after": "This is what both did. Pepsi paid $7.8 billion for PBG and PepsiAmericas, and Coke bought CCE's North American operations in February 2010.",
+        "case": "You take back the trucks and the shelf deals, so one company speaks to Walmart and decides which drinks go out.",
+        "believe": "You are betting that you can run the plants and trucks better than the bottlers did, and that the price is worth it."
       },
       {
         "id": "keep",
         "label": "Keep the franchise model and ask bottlers to invest",
-        "after": "It worked for a century, but bottlers feel shut out of the growth in Gatorade, tea and juice."
+        "after": "It worked for a century, but bottlers feel shut out of the growth in Gatorade, tea and juice.",
+        "case": "The model has worked for a hundred years. Bottlers know their patch, and you do not have to carry the plants.",
+        "believe": "This works if bottlers will invest in new drinks like tea and juice, and big retailers keep talking to them."
       },
       {
         "id": "new",
         "label": "Take over only the new drinks",
-        "after": "My view: a smaller step, but two owners on one delivery route is messy."
+        "after": "My view: a smaller step, but two owners on one delivery route is messy.",
+        "case": "You start where the growth is, with tea, juice and sports drinks. You test the idea before you take on all the plants.",
+        "believe": "You are betting that two owners can share the same trucks without getting in each other's way."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -1093,17 +1147,23 @@ window.CASES.push({
       {
         "id": "raise",
         "label": "Raise the concentrate price 7.6 percent",
-        "after": "This is what Ivester did. Bottlers were furious and complained to the board, and he resigned late in 1999."
+        "after": "This is what Ivester did. Bottlers were furious and complained to the board, and he resigned late in 1999.",
+        "case": "Concentrate is the profit engine, and Wall Street wants more of it. A small rise on every case adds up fast.",
+        "believe": "You are betting that bottlers will pay the extra and keep pushing Coke hard."
       },
       {
         "id": "hold",
         "label": "Keep the old price",
-        "after": "You keep the peace with bottlers, but Wall Street wants margins and Europe is weak."
+        "after": "You keep the peace with bottlers, but Wall Street wants margins and Europe is weak.",
+        "case": "Bottlers are your partners, and Europe is weak. A steady price keeps them close while they are under pressure.",
+        "believe": "This works if you can find your growth somewhere else, and Wall Street stays patient."
       },
       {
         "id": "share",
         "label": "Raise the price and give bottlers extra marketing support",
-        "after": "My view: this gives bottlers a reason to accept it. It only works if they trust you."
+        "after": "My view: this gives bottlers a reason to accept it. It only works if they trust you.",
+        "case": "You take the extra profit and give some back as marketing money, so bottlers see a reason to say yes.",
+        "believe": "This works if bottlers trust that the marketing support is real, and that it is worth more than the increase."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -1215,17 +1275,23 @@ window.CASES.push({
       {
         "id": "above",
         "label": "Price C2 15 percent above regular Coke",
-        "after": "This is what Coke planned. On shelves it sometimes cost 50 percent more, and sales fell almost 60 percent within weeks."
+        "after": "This is what Coke planned. On shelves it sometimes cost 50 percent more, and sales fell almost 60 percent within weeks.",
+        "case": "C2 is a new kind of drink for people who want less sugar. A higher price shows it is premium and lifts the margin.",
+        "believe": "You are betting that people will pay 15 percent more for a drink they have not yet tried."
       },
       {
         "id": "same",
         "label": "Price C2 the same as Coke",
-        "after": "You give up the margin you wanted, but nobody pays extra for a drink they have not tried."
+        "after": "You give up the margin you wanted, but nobody pays extra for a drink they have not tried.",
+        "case": "The same price as Coke means nothing new to explain. Anyone who wants to try it can, without thinking twice.",
+        "believe": "This works if the drink wins on taste and you can live with the usual margin."
       },
       {
         "id": "below",
         "label": "Price C2 below Coke to win trial",
-        "after": "My view: fast trial, but you teach people it is a lesser Coke."
+        "after": "My view: fast trial, but you teach people it is a lesser Coke.",
+        "case": "A lower price brings people in fast. Once they taste it, the brand can build from there.",
+        "believe": "You are betting that people try it for the price and stay for the taste."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -1325,17 +1391,23 @@ window.CASES.push({
       {
         "id": "pitch",
         "label": "Ask why they pay a company that owns their competitors",
-        "after": "This is what Coke did. It persuaded Wendy's and Burger King to switch to Coke."
+        "after": "This is what Coke did. It persuaded Wendy's and Burger King to switch to Coke.",
+        "case": "Wendy's and Burger King pay a company that owns their rival chains. That is a simple question to ask, and Coke is only a drink maker.",
+        "believe": "You are betting that the chains care more about who they pay than about price or habit."
       },
       {
         "id": "chains",
         "label": "Buy or build your own restaurant chains",
-        "after": "You get a captive outlet like Pepsi did, but you now compete with your own customers."
+        "after": "You get a captive outlet like Pepsi did, but you now compete with your own customers.",
+        "case": "Owning restaurants gives you outlets that sell only your drink, every day, in every store.",
+        "believe": "This works if the chains are profitable, and you can run restaurants as well as you run drinks."
       },
       {
         "id": "ignore",
         "label": "Do nothing and keep your other accounts",
-        "after": "You protect the rest, but leave big national contracts open to your rival."
+        "after": "You protect the rest, but leave big national contracts open to your rival.",
+        "case": "Most of your accounts are fine. You keep your focus on the shelf and spend nothing on a fight.",
+        "believe": "You are betting that the big chains will stay with you, and that a rival cannot turn them."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -1502,17 +1574,23 @@ window.CASES.push({
       {
         "id": "direct",
         "label": "Sign direct deals with big retailers yourself",
-        "after": "This is what Coke and Pepsi did, with customer development agreements. Shelf space was kept, but local bottlers felt left out."
+        "after": "This is what Coke and Pepsi did, with customer development agreements. Shelf space was kept, but local bottlers felt left out.",
+        "case": "Walmart wants one conversation with the brand owner. If you give it, you keep the shelf and share the plan.",
+        "believe": "This works if bottlers accept that the big deals are made above them, and still do the delivery."
       },
       {
         "id": "bottlers",
         "label": "Let bottlers lead every retail deal",
-        "after": "It keeps bottlers happy, but Walmart insists on dealing with brand owners directly."
+        "after": "It keeps bottlers happy, but Walmart insists on dealing with brand owners directly.",
+        "case": "Bottlers know the stores and the people. They built the relationships, and that keeps them on your side.",
+        "believe": "You are betting that Walmart will agree to deal with a local bottler."
       },
       {
         "id": "refuse",
         "label": "Refuse Walmart's terms",
-        "after": "The top ten customers are up to 40 percent of Coke's U.S. package volume. You cannot afford to be off their shelf."
+        "after": "The top ten customers are up to 40 percent of Coke's U.S. package volume. You cannot afford to be off their shelf.",
+        "case": "Holding your terms shows you will not be pushed around. A brand people ask for can say no.",
+        "believe": "You are betting that shoppers will go elsewhere before they switch drinks."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -1625,17 +1703,23 @@ window.CASES.push({
       {
         "id": "all",
         "label": "Push all 47 sizes and flavors through your bottlers",
-        "after": "This is what Pepsi did. Small-volume products meant split pallets, and costs climbed for bottlers."
+        "after": "This is what Pepsi did. Small-volume products meant split pallets, and costs climbed for bottlers.",
+        "case": "More sizes and flavors mean more places on the shelf and more reasons to buy. It is how Gatorade stays ahead.",
+        "believe": "You are betting that bottlers can deliver every size without costs eating the extra sales."
       },
       {
         "id": "top",
         "label": "Push only the best sellers",
-        "after": "Cheaper to deliver, but you give up some shelf in convenience and dollar stores."
+        "after": "Cheaper to deliver, but you give up some shelf in convenience and dollar stores.",
+        "case": "Focus on what sells and deliver it well. A short list is faster, cheaper and easier to keep in stock.",
+        "believe": "This works if the best sellers bring most of the growth, and the rest can wait."
       },
       {
         "id": "direct",
         "label": "Ship slow sellers straight to retailers' warehouses",
-        "after": "Brand owners did this with some new drinks. It saved bottler cost, but it cut bottlers out of the store."
+        "after": "Brand owners did this with some new drinks. It saved bottler cost, but it cut bottlers out of the store.",
+        "case": "Slow sellers go straight to retailers' warehouses, so the bottlers' trucks carry what moves fast.",
+        "believe": "You are betting that retailers will handle the odd sizes, and that bottlers will not mind being skipped."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -1747,17 +1831,23 @@ window.CASES.push({
       {
         "id": "no",
         "label": "Say no to the offer",
-        "after": "This is what Coke's board did. It overruled the CEO, and Pepsi bought Quaker in 2001."
+        "after": "This is what Coke's board did. It overruled the CEO, and Pepsi bought Quaker in 2001.",
+        "case": "Soda is the business that built Coke, and its margins are high. The price is steep, and a focused company knows what it does best.",
+        "believe": "You are betting that soda has years of growth left, and that a high price would not pay back."
       },
       {
         "id": "yes",
         "label": "Say yes and buy Quaker",
-        "after": "You get Gatorade and a path beyond soda. The price is high, and Coke's board thought it too high."
+        "after": "You get Gatorade and a path beyond soda. The price is high, and Coke's board thought it too high.",
+        "case": "Gatorade leads sports drinks, and Quaker takes you beyond soda. It is a chance to become a bigger drinks company.",
+        "believe": "This works if the profit from Gatorade over the next years is worth $15.75 billion today."
       },
       {
         "id": "small",
         "label": "Buy smaller beverage brands first",
-        "after": "A cheaper way to learn. Coke did talk to SoBe for two years. Pepsi bought it in weeks."
+        "after": "A cheaper way to learn. Coke did talk to SoBe for two years. Pepsi bought it in weeks.",
+        "case": "A small brand lets you learn a new market without risking the company. You can buy more once it works.",
+        "believe": "You are betting that you can find and buy the right small brand before a rival does."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -1858,17 +1948,23 @@ window.CASES.push({
       {
         "id": "diet",
         "label": "Push diet soda harder",
-        "after": "You stay in a known lane, but many young men refuse to buy anything called diet."
+        "after": "You stay in a known lane, but many young men refuse to buy anything called diet.",
+        "case": "Diet soda is already growing. Pushing it harder fits what is happening, and you already have the brand and the trucks.",
+        "believe": "You are betting that the word diet will not put young men off."
       },
       {
         "id": "zero",
         "label": "Launch a zero-calorie Coke for men who shun the diet label",
-        "after": "This is what Coke did with Coke Zero in 2005. It grew at double digits year after year."
+        "after": "This is what Coke did with Coke Zero in 2005. It grew at double digits year after year.",
+        "case": "It is the real Coke taste with zero calories, and the word diet is nowhere. Young men who will not buy diet can buy this.",
+        "believe": "This works if people believe it tastes like Coke, and it does not eat the sales of Coke and Diet Coke."
       },
       {
         "id": "sugar",
         "label": "Cut the sugar in Coke slowly",
-        "after": "My view: it is quiet and safe, but it gives nobody a new reason to buy."
+        "after": "My view: it is quiet and safe, but it gives nobody a new reason to buy.",
+        "case": "Cutting the sugar slowly changes the whole line without a fanfare. Every can gets healthier and no one is asked to choose.",
+        "believe": "You are betting that people will not notice, and that sugar is the real reason sales are falling."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -1968,17 +2064,23 @@ window.CASES.push({
       {
         "id": "skip",
         "label": "Skip water and defend soda",
-        "after": "You miss the fastest-growing drink of 2000 to 2007."
+        "after": "You miss the fastest-growing drink of 2000 to 2007.",
+        "case": "Water is cheap to make and easy to copy. Soda margins are far better, so you stay with what you do best.",
+        "believe": "You are betting that water will stay low profit, and that soda will keep its place."
       },
       {
         "id": "own",
         "label": "Launch your own purified water and use your trucks",
-        "after": "This is what both did. Pepsi launched Aquafina in 1998 and Coke launched Dasani in 1999. Both became leading brands, until the downturn."
+        "after": "This is what both did. Pepsi launched Aquafina in 1998 and Coke launched Dasani in 1999. Both became leading brands, until the downturn.",
+        "case": "You already have the trucks, the shelf space and the coolers. Your own purified water can be on sale everywhere on day one.",
+        "believe": "This works if your distribution is enough to make a brand, even when the product is simple."
       },
       {
         "id": "spring",
         "label": "Buy a spring water brand",
-        "after": "HBS says purified water on strong distribution outran many spring water brands."
+        "after": "HBS says purified water on strong distribution outran many spring water brands.",
+        "case": "A spring water brand already has a name, a story and a following. You buy a head start instead of building from scratch.",
+        "believe": "You are betting that buyers want a source they can name, and that you can grow it."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -2081,17 +2183,23 @@ window.CASES.push({
       {
         "id": "back",
         "label": "Back one big bottler with borrowed money",
-        "after": "This is what Pepsi did with Baesa. By early 1996 its Brazilian plants ran at a third of capacity, and it lost $300 million in six months."
+        "after": "This is what Pepsi did with Baesa. By early 1996 its Brazilian plants ran at a third of capacity, and it lost $300 million in six months.",
+        "case": "Charles Beach took Buenos Aires from almost nothing to 34 percent in three years. You back a proven winner who can do it again.",
+        "believe": "You are betting that Beach can win in Brazil as he did in Argentina, and that the debt will not slow him."
       },
       {
         "id": "stages",
         "label": "Enter in stages with several partners",
-        "after": "My view: slower, but one failure does not sink the region."
+        "after": "My view: slower, but one failure does not sink the region.",
+        "case": "Several partners and small steps teach you the market before you commit. One miss does not sink you.",
+        "believe": "This works if you can move slowly and Coke does not get there first."
       },
       {
         "id": "skip",
         "label": "Skip Brazil",
-        "after": "You avoid the risk, but Brazil is the third-largest soft drink market in the world."
+        "after": "You avoid the risk, but Brazil is the third-largest soft drink market in the world.",
+        "case": "Pepsi has failed in Brazil three times. Saving the money and the focus for stronger markets is a sound call.",
+        "believe": "You are betting that you can grow enough elsewhere without the third-largest market."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -2203,17 +2311,23 @@ window.CASES.push({
       {
         "id": "fly",
         "label": "Fly to Brussels now and face the public",
-        "after": "This is the move Coke made too late. Ivester arrived on June 18, ten days after the first scare."
+        "after": "This is the move Coke made too late. Ivester arrived on June 18, ten days after the first scare.",
+        "case": "A CEO in the room shows the company cares. A face and an apology stop a story before it grows.",
+        "believe": "You are betting that going early looks like concern, and not like an admission of guilt."
       },
       {
         "id": "wait",
         "label": "Wait for lab results and let local managers speak",
-        "after": "This is what Coke did at first. It told the health minister it was a taste and color issue, and more students fell sick during the meeting."
+        "after": "This is what Coke did at first. It told the health minister it was a taste and color issue, and more students fell sick during the meeting.",
+        "case": "Without lab results you may say something wrong. Local managers know the people and the law, and facts come first.",
+        "believe": "This works if the problem is small and the facts arrive before the fear does."
       },
       {
         "id": "blame",
         "label": "Name a cause quickly and defend the product",
-        "after": "Coke later blamed defective carbon dioxide and a wood preservative on cans, while bans kept spreading."
+        "after": "Coke later blamed defective carbon dioxide and a wood preservative on cans, while bans kept spreading.",
+        "case": "Naming a cause gives people an answer and shows the company is in control. It also protects a brand that may have done nothing wrong.",
+        "believe": "You are betting that the cause is the right one, and that governments accept it."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -2310,17 +2424,23 @@ window.CASES.push({
       {
         "id": "ads",
         "label": "Run ads and take Coke's customers while it is weak",
-        "after": "A Pepsi bottler said people were buying water and juice instead of soda. An attack could hurt the whole category."
+        "after": "A Pepsi bottler said people were buying water and juice instead of soda. An attack could hurt the whole category.",
+        "case": "A rival is stumbling and customers are looking for a drink. If you are not there, someone else will be.",
+        "believe": "You are betting that shoppers will move to Pepsi, and not away from soda."
       },
       {
         "id": "reg",
         "label": "Stay quiet in public and take your case to regulators",
-        "after": "This is what Pepsi did. EU officials raided Coke in July 1999 after a Pepsi complaint, and in 2004 the case ended with Coke dropping its incentive discounts."
+        "after": "This is what Pepsi did. EU officials raided Coke in July 1999 after a Pepsi complaint, and in 2004 the case ended with Coke dropping its incentive discounts.",
+        "case": "Say nothing loud and let the rules do the work. If Coke has blocked rivals, regulators can open the shelf for everyone.",
+        "believe": "This works if Coke's deals break the rules, and regulators take the case."
       },
       {
         "id": "price",
         "label": "Cut your price",
-        "after": "My view: it costs margin without winning share while soda demand is falling."
+        "after": "My view: it costs margin without winning share while soda demand is falling.",
+        "case": "A lower price gives people a simple reason to try Pepsi while they are looking.",
+        "believe": "You are betting that the sales you gain are worth more than the profit you give up."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -2430,17 +2550,23 @@ window.CASES.push({
       {
         "id": "coke",
         "label": "Buy Parle's brands and push Coke first",
-        "after": "This is what Coke did at first. It cut support for Thums Up, customers stayed loyal, and Coke later gave it back its own identity."
+        "after": "This is what Coke did at first. It cut support for Thums Up, customers stayed loyal, and Coke later gave it back its own identity.",
+        "case": "Coke is the global brand, and buying Parle's brands clears the field. You can put your full weight behind the Coke name from day one.",
+        "believe": "You are betting that Indians will move from a loved local cola to a foreign one."
       },
       {
         "id": "tu",
         "label": "Buy Parle's brands and keep Thums Up as the flagship",
-        "after": "It uses the loyalty already there. Coke got there later, after losing time."
+        "after": "It uses the loyalty already there. Coke got there later, after losing time.",
+        "case": "Thums Up is already India's cola. You buy love that took years to earn, and sell Coke next to it.",
+        "believe": "This works if Thums Up and Coke can grow side by side without taking from each other."
       },
       {
         "id": "build",
         "label": "Build from scratch with the Coke brand alone",
-        "after": "Clean, but Thums Up was already India's cola, and the deal came with Parle's bottlers."
+        "after": "Clean, but Thums Up was already India's cola, and the deal came with Parle's bottlers.",
+        "case": "Starting fresh with the Coke name keeps the brand pure and the story clear. There are no old habits to carry.",
+        "believe": "You are betting that the Coke brand alone is strong enough to win India, and that you can build the plants and routes yourself."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -2558,17 +2684,23 @@ window.CASES.push({
       {
         "id": "formula",
         "label": "Change the formula",
-        "after": "Coke tried this in 1985 (case 5). Taste is not the problem here."
+        "after": "Coke tried this in 1985 (case 5). Taste is not the problem here.",
+        "case": "If sales are falling, the drink may need to change. A new taste gives people a reason to look again.",
+        "believe": "You are betting that taste is why young people left."
       },
       {
         "id": "names",
         "label": "Keep the drink and logo, put popular first names on the label",
-        "after": "This is what Coke did. In the U.S. in 2014, volume rose 0.4 percent over 12 weeks, the first rise in 11 years."
+        "after": "This is what Coke did. In the U.S. in 2014, volume rose 0.4 percent over 12 weeks, the first rise in 11 years.",
+        "case": "A bottle with your name, or a friend's, makes buying personal. You can share it, so it sells more than one can.",
+        "believe": "This works if people care about the label enough to look for their name and buy it for others."
       },
       {
         "id": "price",
         "label": "Cut the price",
-        "after": "My view: easy to copy, and it does not make anyone feel the drink is for them."
+        "after": "My view: easy to copy, and it does not make anyone feel the drink is for them.",
+        "case": "A lower price brings people back quickly, with no new product to build.",
+        "believe": "You are betting that price is what kept young people away."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -2687,17 +2819,23 @@ window.CASES.push({
       {
         "id": "go",
         "label": "Release the ad as planned",
-        "after": "This is what Pepsi did. The backlash was global and the ad was pulled within 24 hours."
+        "after": "This is what Pepsi did. The backlash was global and the ad was pulled within 24 hours.",
+        "case": "The ad is beautiful and brings people together. It speaks to a generation that cares and puts Pepsi inside the conversation.",
+        "believe": "You are betting that viewers will read it as hope, and not as a brand using a cause."
       },
       {
         "id": "test",
         "label": "Show it first to people from the movements it depicts",
-        "after": "Slower, and it may kill the idea. It is far cheaper than a global apology."
+        "after": "Slower, and it may kill the idea. It is far cheaper than a global apology.",
+        "case": "Showing it to the people it is about means you hear the problems before the world does. It is the cheapest test you will run.",
+        "believe": "This works if the group you ask is honest, and you act on what they say."
       },
       {
         "id": "shelve",
         "label": "Shelve the idea",
-        "after": "You lose the work done, but you avoid borrowing a cause you do not own."
+        "after": "You lose the work done, but you avoid borrowing a cause you do not own.",
+        "case": "Not every good-looking idea should run. Dropping it protects the brand from an issue that is not its own.",
+        "believe": "You are betting that the work already done is worth less than the risk."
       }
     ],
     "giveUp": "What do you give up with this choice?"
@@ -2800,17 +2938,23 @@ window.CASES.push({
       {
         "id": "cut",
         "label": "Cut about 20 percent of U.S. products and lower prices on core brands",
-        "after": "This is what PepsiCo agreed with Elliott in December 2025, with a North America supply chain review due in late 2026."
+        "after": "This is what PepsiCo agreed with Elliott in December 2025, with a North America supply chain review due in late 2026.",
+        "case": "Fewer products mean a simpler supply chain, and lower prices on the core brands bring back shoppers who walked away.",
+        "believe": "You are betting that cutting the slow sellers loses less than it saves."
       },
       {
         "id": "raise",
         "label": "Raise prices again to protect margins",
-        "after": "PepsiCo itself said years of double-digit price rises had weakened demand."
+        "after": "PepsiCo itself said years of double-digit price rises had weakened demand.",
+        "case": "Higher prices lift profit now, and loyal customers will pay for the brands they love.",
+        "believe": "This works if shoppers keep paying and do not move to cheaper drinks."
       },
       {
         "id": "buy",
         "label": "Buy new fast-growing brands and change nothing else",
-        "after": "Pepsi did buy poppi for $1.95 billion. One brand does not fix a whole portfolio."
+        "after": "Pepsi did buy poppi for $1.95 billion. One brand does not fix a whole portfolio.",
+        "case": "New brands like poppi sit where the growth is, in health and function. You do not have to change the old business to win in the new one.",
+        "believe": "You are betting that fast-growing brands can lift a big company on their own."
       }
     ],
     "giveUp": "What do you give up with this choice?"

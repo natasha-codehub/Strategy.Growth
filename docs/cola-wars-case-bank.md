@@ -1063,3 +1063,346 @@ Hindustan Coca-Cola Beverages IPO filing coverage, November 2026: Kotak Neo arti
 Daily Pioneer interview with Ramesh Chauhan and ICMR case study on Coca-Cola India. Case 21 (the 1993 Parle deal, reported at about $60 million).
 
 **Not checked against a primary source:** Coke Zero Sugar and Pepsi Zero Sugar U.S. share figures and the 2025 Pepsi Challenge revival were seen only in search snippets, so they are not used in the cases.
+
+## The options in the app (Your call)
+
+Each case stops at a decision with three options. When you tap an option, the app shows two lines under it, with no labels: the case for the option, then what you would have to believe. The labels below are here for whoever writes the next case. See "Writing the options" in the learning plan for the rules.
+
+The option marked (what the company did) is revealed in the app only after the choice, in "What happened".
+
+### Case 1. The nickel that saved Pepsi
+
+**Sell the same 6.5 oz bottle at a lower price**
+- Case for it: Customers see the same bottle for less, and they understand it in a second. There is nothing new to explain.
+- You would have to believe: This works if Coke does not cut its price too, and Pepsi can live on thinner profit.
+
+**Sell a bigger 12 oz bottle for the same nickel** (what the company did)
+- Case for it: We stop fighting on Coke's name and change what a nickel buys. Twice the drink for the same price is easy to see and easy to say.
+- You would have to believe: You are betting that the bigger bottle costs less to fill than the new sales it brings.
+
+**Make a cheaper drink to protect your margin**
+- Case for it: The shelf price stays a nickel, and every bottle we sell still makes money. We stay alive while we build the brand.
+- You would have to believe: You are betting that customers will not notice, or will not mind, a lighter drink.
+
+### Case 2. A dollar for the right to bottle
+
+**Build your own bottling plants across the country**
+- Case for it: You control every bottle, every plant and the quality. The brand stays exactly as you made it.
+- You would have to believe: This works if you can raise the cash for plants across the country and wait years for them to pay back.
+
+**Give bottling rights to local owners for a dollar** (what the company did)
+- Case for it: Local owners put up the money, the trucks and the sweat. Coke sells the syrup and grows without building a thing.
+- You would have to believe: You are betting that independent owners will guard the quality and the brand as if it were their own.
+
+**Stay with fountains only**
+- Case for it: Fountains are where people already drink Coke, and you control every glass. It is simple, and it is working.
+- You would have to believe: You are betting that people will keep coming to the fountain and will not need to take the drink home.
+
+### Case 3. The Pepsi Generation
+
+**Compete on tradition and family, like Coke**
+- Case for it: Tradition and family are the safest ground in the drink. Most buyers are there, so you aim at the biggest crowd.
+- You would have to believe: You are betting that a family drink can win people who already see Coke as the original.
+
+**Serve the young and the young at heart** (what the company did)
+- Case for it: Young people choose a drink for who they are, and they have not made up their minds yet. Own them early and you own the next thirty years.
+- You would have to believe: This works if young buyers keep growing in number and keep caring what their drink says about them.
+
+**Cut the price again**
+- Case for it: Everyone understands a lower price. It shows up on the shelf the same day.
+- You would have to believe: This works if Coke does not follow, and Pepsi can afford smaller profit for a long time.
+
+### Case 4. The Pepsi Challenge
+
+**Outspend Coke on ads**
+- Case for it: Advertising builds the brand in every home. A louder Pepsi becomes a more familiar Pepsi.
+- You would have to believe: You are betting that Pepsi can find enough money to be heard over Coke.
+
+**Run a blind taste test in public** (what the company did)
+- Case for it: People trust their own tongue more than any ad. If they pick Pepsi with the label hidden, you win the argument without saying a word.
+- You would have to believe: This works if Pepsi really does win the sip, and people care more about taste than about the name.
+
+**Buy more vending machines**
+- Case for it: A drink within reach is a drink you buy. More machines put Pepsi in front of people at the moment they are thirsty.
+- You would have to believe: You are betting that you can place machines faster than Coke can, and that people pick whatever is closest.
+
+### Case 5. New Coke
+
+**Replace the old Coke with the new formula** (what the company did)
+- Case for it: The new taste beat Pepsi and the old Coke in the test. One Coke, one story, and the whole company behind a better drink.
+- You would have to believe: You are betting that the test shows what people will do every day, and that they will accept the change.
+
+**Launch the new one and keep the old one on shelves**
+- Case for it: Customers who want the new taste can have it, and the old one stays for those who love it. Nobody is told to give anything up.
+- You would have to believe: This works if two Cokes do not confuse people or eat each other's sales.
+
+**Keep the old Coke and change nothing**
+- Case for it: The old Coke is the most trusted name in the drink. Leaving it alone protects what took a hundred years to build.
+- You would have to believe: You are betting that Pepsi's lead is a marketing problem, not a taste problem.
+
+### Case 6. Putting the sacred name on a diet drink
+
+**Put the Coke name on the new diet drink** (what the company did)
+- Case for it: The Coke name is the strongest in the world. Put it on a diet drink and people trust it before the first sip.
+- You would have to believe: You are betting that the name can stretch to a new drink without making the original look smaller.
+
+**Keep Tab as the only diet cola**
+- Case for it: Tab keeps the Coke name safe and pure. Diet drinkers already know it, and nothing is put at risk.
+- You would have to believe: This works if Tab can keep growing without help from the Coke name.
+
+**Launch a new diet brand with a new name**
+- Case for it: A new name gives the diet drink a clean start, and the Coke brand never gets tied to dieting.
+- You would have to believe: You are betting that you can build a new brand quickly, with enough ad money to make it known.
+
+### Case 7. Which half of the can would you own?
+
+**The syrup and brand business** (what the company did)
+- Case for it: You sell the syrup and own the brand. The money per case is high and you carry little equipment.
+- You would have to believe: You are betting that bottlers will keep doing the hard work of filling and delivering, and that you can stay on good terms with them.
+
+**The bottler**
+- Case for it: You are the one in the store with the drink in your hand. Nobody reaches the customer without you.
+- You would have to believe: This works if you can run plants and trucks well enough that the volume pays for the work.
+
+**Both halves**
+- Case for it: You keep every dollar from syrup to shelf, and nobody can squeeze you in the middle.
+- You would have to believe: You are betting that investors will reward owning everything, and that you can pay for all the plants and trucks.
+
+### Case 8. Coke sells its bottlers to the public
+
+**Keep buying and running the bottlers yourself**
+- Case for it: Owning your big bottlers means one team, one plan and full control of the shelf.
+- You would have to believe: This works if you can keep funding bottlers with debt, and investors stay patient.
+
+**Sell 51 percent to the public as a new company, keep the rest** (what the company did)
+- Case for it: Selling most of it to the public raises cash and cleans up the books, while you keep a big say in how it is run.
+- You would have to believe: You are betting that a bottler with its own investors will still run the way Coke wants.
+
+**Sell all bottlers back to small independents**
+- Case for it: Small independent owners know their towns. The debt goes away, and Coke goes back to selling syrup and brand.
+- You would have to believe: This works if independents will keep putting Coke first without being told.
+
+### Case 9. The great U-turn
+
+**Buy your big bottlers back** (what the company did)
+- Case for it: You take back the trucks and the shelf deals, so one company speaks to Walmart and decides which drinks go out.
+- You would have to believe: You are betting that you can run the plants and trucks better than the bottlers did, and that the price is worth it.
+
+**Keep the franchise model and ask bottlers to invest**
+- Case for it: The model has worked for a hundred years. Bottlers know their patch, and you do not have to carry the plants.
+- You would have to believe: This works if bottlers will invest in new drinks like tea and juice, and big retailers keep talking to them.
+
+**Take over only the new drinks**
+- Case for it: You start where the growth is, with tea, juice and sports drinks. You test the idea before you take on all the plants.
+- You would have to believe: You are betting that two owners can share the same trucks without getting in each other's way.
+
+### Case 10. The price hike that cost a CEO his job
+
+**Raise the concentrate price 7.6 percent** (what the company did)
+- Case for it: Concentrate is the profit engine, and Wall Street wants more of it. A small rise on every case adds up fast.
+- You would have to believe: You are betting that bottlers will pay the extra and keep pushing Coke hard.
+
+**Keep the old price**
+- Case for it: Bottlers are your partners, and Europe is weak. A steady price keeps them close while they are under pressure.
+- You would have to believe: This works if you can find your growth somewhere else, and Wall Street stays patient.
+
+**Raise the price and give bottlers extra marketing support**
+- Case for it: You take the extra profit and give some back as marketing money, so bottlers see a reason to say yes.
+- You would have to believe: This works if bottlers trust that the marketing support is real, and that it is worth more than the increase.
+
+### Case 11. C2: a premium on the wrong shelf
+
+**Price C2 15 percent above regular Coke** (what the company did)
+- Case for it: C2 is a new kind of drink for people who want less sugar. A higher price shows it is premium and lifts the margin.
+- You would have to believe: You are betting that people will pay 15 percent more for a drink they have not yet tried.
+
+**Price C2 the same as Coke**
+- Case for it: The same price as Coke means nothing new to explain. Anyone who wants to try it can, without thinking twice.
+- You would have to believe: This works if the drink wins on taste and you can live with the usual margin.
+
+**Price C2 below Coke to win trial**
+- Case for it: A lower price brings people in fast. Once they taste it, the brand can build from there.
+- You would have to believe: You are betting that people try it for the price and stay for the taste.
+
+### Case 12. Pepsi buys its customers' competitors
+
+**Ask why they pay a company that owns their competitors** (what the company did)
+- Case for it: Wendy's and Burger King pay a company that owns their rival chains. That is a simple question to ask, and Coke is only a drink maker.
+- You would have to believe: You are betting that the chains care more about who they pay than about price or habit.
+
+**Buy or build your own restaurant chains**
+- Case for it: Owning restaurants gives you outlets that sell only your drink, every day, in every store.
+- You would have to believe: This works if the chains are profitable, and you can run restaurants as well as you run drinks.
+
+**Do nothing and keep your other accounts**
+- Case for it: Most of your accounts are fine. You keep your focus on the shelf and spend nothing on a fight.
+- You would have to believe: You are betting that the big chains will stay with you, and that a rival cannot turn them.
+
+### Case 13. Walmart at the door
+
+**Sign direct deals with big retailers yourself** (what the company did)
+- Case for it: Walmart wants one conversation with the brand owner. If you give it, you keep the shelf and share the plan.
+- You would have to believe: This works if bottlers accept that the big deals are made above them, and still do the delivery.
+
+**Let bottlers lead every retail deal**
+- Case for it: Bottlers know the stores and the people. They built the relationships, and that keeps them on your side.
+- You would have to believe: You are betting that Walmart will agree to deal with a local bottler.
+
+**Refuse Walmart's terms**
+- Case for it: Holding your terms shows you will not be pushed around. A brand people ask for can say no.
+- You would have to believe: You are betting that shoppers will go elsewhere before they switch drinks.
+
+### Case 14. Forty-seven Gatorades
+
+**Push all 47 sizes and flavors through your bottlers** (what the company did)
+- Case for it: More sizes and flavors mean more places on the shelf and more reasons to buy. It is how Gatorade stays ahead.
+- You would have to believe: You are betting that bottlers can deliver every size without costs eating the extra sales.
+
+**Push only the best sellers**
+- Case for it: Focus on what sells and deliver it well. A short list is faster, cheaper and easier to keep in stock.
+- You would have to believe: This works if the best sellers bring most of the growth, and the rest can wait.
+
+**Ship slow sellers straight to retailers' warehouses**
+- Case for it: Slow sellers go straight to retailers' warehouses, so the bottlers' trucks carry what moves fast.
+- You would have to believe: You are betting that retailers will handle the odd sizes, and that bottlers will not mind being skipped.
+
+### Case 15. A soda company or a beverage and snack company?
+
+**Say no to the offer** (what the company did)
+- Case for it: Soda is the business that built Coke, and its margins are high. The price is steep, and a focused company knows what it does best.
+- You would have to believe: You are betting that soda has years of growth left, and that a high price would not pay back.
+
+**Say yes and buy Quaker**
+- Case for it: Gatorade leads sports drinks, and Quaker takes you beyond soda. It is a chance to become a bigger drinks company.
+- You would have to believe: This works if the profit from Gatorade over the next years is worth $15.75 billion today.
+
+**Buy smaller beverage brands first**
+- Case for it: A small brand lets you learn a new market without risking the company. You can buy more once it works.
+- You would have to believe: You are betting that you can find and buy the right small brand before a rival does.
+
+### Case 16. Coke Zero and the word "diet"
+
+**Push diet soda harder**
+- Case for it: Diet soda is already growing. Pushing it harder fits what is happening, and you already have the brand and the trucks.
+- You would have to believe: You are betting that the word diet will not put young men off.
+
+**Launch a zero-calorie Coke for men who shun the diet label** (what the company did)
+- Case for it: It is the real Coke taste with zero calories, and the word diet is nowhere. Young men who will not buy diet can buy this.
+- You would have to believe: This works if people believe it tastes like Coke, and it does not eat the sales of Coke and Diet Coke.
+
+**Cut the sugar in Coke slowly**
+- Case for it: Cutting the sugar slowly changes the whole line without a fanfare. Every can gets healthier and no one is asked to choose.
+- You would have to believe: You are betting that people will not notice, and that sugar is the real reason sales are falling.
+
+### Case 17. Water: all trucks, no loyalty
+
+**Skip water and defend soda**
+- Case for it: Water is cheap to make and easy to copy. Soda margins are far better, so you stay with what you do best.
+- You would have to believe: You are betting that water will stay low profit, and that soda will keep its place.
+
+**Launch your own purified water and use your trucks** (what the company did)
+- Case for it: You already have the trucks, the shelf space and the coolers. Your own purified water can be on sale everywhere on day one.
+- You would have to believe: This works if your distribution is enough to make a brand, even when the product is simple.
+
+**Buy a spring water brand**
+- Case for it: A spring water brand already has a name, a story and a following. You buy a head start instead of building from scratch.
+- You would have to believe: You are betting that buyers want a source they can name, and that you can grow it.
+
+### Case 18. Pepsi bets South America on one bottler
+
+**Back one big bottler with borrowed money** (what the company did)
+- Case for it: Charles Beach took Buenos Aires from almost nothing to 34 percent in three years. You back a proven winner who can do it again.
+- You would have to believe: You are betting that Beach can win in Brazil as he did in Argentina, and that the debt will not slow him.
+
+**Enter in stages with several partners**
+- Case for it: Several partners and small steps teach you the market before you commit. One miss does not sink you.
+- You would have to believe: This works if you can move slowly and Coke does not get there first.
+
+**Skip Brazil**
+- Case for it: Pepsi has failed in Brazil three times. Saving the money and the focus for stronger markets is a sound call.
+- You would have to believe: You are betting that you can grow enough elsewhere without the third-largest market.
+
+### Case 19. Belgium, 1999: ten days late
+
+**Fly to Brussels now and face the public**
+- Case for it: A CEO in the room shows the company cares. A face and an apology stop a story before it grows.
+- You would have to believe: You are betting that going early looks like concern, and not like an admission of guilt.
+
+**Wait for lab results and let local managers speak** (what the company did)
+- Case for it: Without lab results you may say something wrong. Local managers know the people and the law, and facts come first.
+- You would have to believe: This works if the problem is small and the facts arrive before the fear does.
+
+**Name a cause quickly and defend the product**
+- Case for it: Naming a cause gives people an answer and shows the company is in control. It also protects a brand that may have done nothing wrong.
+- You would have to believe: You are betting that the cause is the right one, and that governments accept it.
+
+### Case 20. Pepsi holds back, then calls the regulator
+
+**Run ads and take Coke's customers while it is weak**
+- Case for it: A rival is stumbling and customers are looking for a drink. If you are not there, someone else will be.
+- You would have to believe: You are betting that shoppers will move to Pepsi, and not away from soda.
+
+**Stay quiet in public and take your case to regulators** (what the company did)
+- Case for it: Say nothing loud and let the rules do the work. If Coke has blocked rivals, regulators can open the shelf for everyone.
+- You would have to believe: This works if Coke's deals break the rules, and regulators take the case.
+
+**Cut your price**
+- Case for it: A lower price gives people a simple reason to try Pepsi while they are looking.
+- You would have to believe: You are betting that the sales you gain are worth more than the profit you give up.
+
+### Case 21. Thums Up: the local hero Coke tried to bury
+
+**Buy Parle's brands and push Coke first** (what the company did)
+- Case for it: Coke is the global brand, and buying Parle's brands clears the field. You can put your full weight behind the Coke name from day one.
+- You would have to believe: You are betting that Indians will move from a loved local cola to a foreign one.
+
+**Buy Parle's brands and keep Thums Up as the flagship**
+- Case for it: Thums Up is already India's cola. You buy love that took years to earn, and sell Coke next to it.
+- You would have to believe: This works if Thums Up and Coke can grow side by side without taking from each other.
+
+**Build from scratch with the Coke brand alone**
+- Case for it: Starting fresh with the Coke name keeps the brand pure and the story clear. There are no old habits to carry.
+- You would have to believe: You are betting that the Coke brand alone is strong enough to win India, and that you can build the plants and routes yourself.
+
+### Case 22. One logo, or ten?
+
+**Change the formula**
+- Case for it: If sales are falling, the drink may need to change. A new taste gives people a reason to look again.
+- You would have to believe: You are betting that taste is why young people left.
+
+**Keep the drink and logo, put popular first names on the label** (what the company did)
+- Case for it: A bottle with your name, or a friend's, makes buying personal. You can share it, so it sells more than one can.
+- You would have to believe: This works if people care about the label enough to look for their name and buy it for others.
+
+**Cut the price**
+- Case for it: A lower price brings people back quickly, with no new product to build.
+- You would have to believe: You are betting that price is what kept young people away.
+
+### Case 23. The ad that lasted a day
+
+**Release the ad as planned** (what the company did)
+- Case for it: The ad is beautiful and brings people together. It speaks to a generation that cares and puts Pepsi inside the conversation.
+- You would have to believe: You are betting that viewers will read it as hope, and not as a brand using a cause.
+
+**Show it first to people from the movements it depicts**
+- Case for it: Showing it to the people it is about means you hear the problems before the world does. It is the cheapest test you will run.
+- You would have to believe: This works if the group you ask is honest, and you act on what they say.
+
+**Shelve the idea**
+- Case for it: Not every good-looking idea should run. Dropping it protects the brand from an issue that is not its own.
+- You would have to believe: You are betting that the work already done is worth less than the risk.
+
+### Case 24. The war in December 2026
+
+**Cut about 20 percent of U.S. products and lower prices on core brands** (what the company did)
+- Case for it: Fewer products mean a simpler supply chain, and lower prices on the core brands bring back shoppers who walked away.
+- You would have to believe: You are betting that cutting the slow sellers loses less than it saves.
+
+**Raise prices again to protect margins**
+- Case for it: Higher prices lift profit now, and loyal customers will pay for the brands they love.
+- You would have to believe: This works if shoppers keep paying and do not move to cheaper drinks.
+
+**Buy new fast-growing brands and change nothing else**
+- Case for it: New brands like poppi sit where the growth is, in health and function. You do not have to change the old business to win in the new one.
+- You would have to believe: You are betting that fast-growing brands can lift a big company on their own.
+
