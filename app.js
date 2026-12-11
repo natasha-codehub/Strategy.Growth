@@ -3,10 +3,16 @@
   var app = document.getElementById("app");
   var STEPS = ["Story", "Your call", "What happened", "The idea", "Grade it", "Fix it", "Quiz", "Take it with you"];
 
+  // Answers live in memory only, so a refresh starts every case fresh.
+  // Turn PERSIST on when answers are saved per user (login and a database).
+  var PERSIST = false;
+  try { if (!PERSIST) Object.keys(localStorage).forEach(function (k) { if (k.indexOf("sg:") === 0) localStorage.removeItem(k); }); } catch (e) { /* storage is optional */ }
   function load(id) {
+    if (!PERSIST) return {};
     try { return JSON.parse(localStorage.getItem("sg:" + id)) || {}; } catch (e) { return {}; }
   }
   function save(id, data) {
+    if (!PERSIST) return;
     try { localStorage.setItem("sg:" + id, JSON.stringify(data)); } catch (e) { /* storage is optional */ }
   }
   var memory = {};
@@ -73,7 +79,7 @@
     var shown = all.filter(function (c) { return filter === "All" || c.tags.indexOf(filter) > -1; });
     var out = [
       el("h1", {}, "Decide first. Then see what happened."),
-      el("p", { class: "meta" }, doneCount + " of " + all.length + " cases done. Answers stay in this browser."),
+      el("p", { class: "meta" }, doneCount + " of " + all.length + " cases done. Answers are not saved, so a refresh starts fresh."),
       el("div", { class: "chips", role: "group", "aria-label": "Filter by tag" }, chips)
     ];
     var lastSeries = null, lastPart = null;
@@ -222,24 +228,30 @@
       c.quiz.forEach(function (q, i) {
         add(el("h3", {}, q.q));
         var why = el("p", { "aria-live": "polite" });
+        var again = el("button", { class: "btn ghost small", type: "button", hidden: "" }, "Pick again");
         var buttons = q.options.map(function (label, j) {
           var b = el("button", { class: "choice", type: "button" }, label);
           b.addEventListener("click", function () { a.quiz[i] = j; mark(); keep(); });
           return b;
         });
+        again.addEventListener("click", function () { delete a.quiz[i]; mark(); keep(); });
         function mark() {
           var picked = a.quiz[i];
-          if (picked == null) return;
           buttons.forEach(function (b, j) {
-            b.disabled = true;
+            b.disabled = picked != null;
+            b.classList.remove("correct", "wrong");
+            b.textContent = q.options[j];
+            if (picked == null) return;
             if (j === q.answer) { b.classList.add("correct"); b.textContent = q.options[j] + " (right answer)"; }
             else if (j === picked) { b.classList.add("wrong"); b.textContent = q.options[j] + " (your pick)"; }
           });
-          why.textContent = q.why;
+          why.textContent = picked == null ? "" : q.why;
+          again.hidden = picked == null;
         }
         mark();
         add(buttons);
         add(why);
+        add(again);
       });
       ready = function () { return Object.keys(a.quiz).length === c.quiz.length; };
     } else {

@@ -76,3 +76,9 @@ Import this repository in Vercel. Choose "Other" as the framework preset and lea
 Copy `cases/jio.js`, change the content, and add a `<script>` line for it in `index.html`.
 
 Answers are saved only in your own browser.
+
+## Answers are not saved (for now)
+
+The app keeps your answers in memory only. Moving between steps keeps them. A refresh clears them, and the app also deletes any answers an older version stored in the browser, so every case starts fresh. This is on purpose, because I use the app to revise. When answers are saved per user (login and a database), set `PERSIST` to true at the top of `app.js` or replace `load` and `save`.
+
+In the quiz step, each question has a "Pick again" button that clears your pick, so you can answer it again.
